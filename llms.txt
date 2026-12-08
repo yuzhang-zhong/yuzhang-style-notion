@@ -4,8 +4,8 @@
 
 - Install for Claude Code: `git clone https://github.com/yuzhang-zhong/yuzhang-style-notion.git ~/.claude/skills/yuzhang-style-notion`
 - Install for other clients: `npx skills add yuzhang-zhong/yuzhang-style-notion` (add `-g` for a global install)
-- No runtime dependencies. It does not connect to or modify Notion by itself.
-- Modes: new research note, revision that keeps the author's structure and voice, paragraph-by-paragraph translation.
+- No runtime dependencies (an optional PDF crop helper needs PyMuPDF). It does not connect to or modify Notion by itself.
+- Modes: new research note, revision that keeps the author's structure and voice, in-place deepening of an existing page, paragraph-by-paragraph translation.
 - License: MIT. Author: Yuzhang Zhong.
 
 ## Core
@@ -13,7 +13,11 @@
 - [SKILL.md](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/SKILL.md): the workflow the assistant follows for new pages, revisions, and translations
 - [Page patterns](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/page-patterns.md): title formula, five-block opening, running example, paper paragraphs, caption forms, tables, closing, series hub page (Chinese)
 - [Visual execution](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/visual-execution.md): choosing, capturing, crediting, and checking figures
+- [Number scope](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/number-scope.md): denominators, budgets, best-of-N, scoring, versions, abstract vs table mismatches (Chinese)
+- [Survey research](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/survey-research.md): two research rounds, evidence log, route grouping (Chinese)
+- [Notion execution](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/notion-execution.md): block syntax, image uploads, in-place deepening, post-write checks, recurring series updates (Chinese)
 - [Runbook](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/runbook.md): checks from input to delivery and a five-minute dry run (Chinese)
+- [PDF figure crop helper](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/scripts/crop_figure.py): optional, needs PyMuPDF
 
 ## Templates and examples
 

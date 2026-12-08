@@ -44,7 +44,7 @@ npx skills add yuzhang-zhong/yuzhang-style-notion
 
 **Without installing**: give [SKILL.md](SKILL.md) and the reference files you need to the assistant in the conversation.
 
-The skill has no runtime dependencies and does not connect to or modify Notion by itself. To have the assistant write straight into Notion, your client needs a Notion connector with write access.
+The skill has no runtime dependencies (the optional PDF crop helper needs PyMuPDF) and does not connect to or modify Notion by itself. To have the assistant write straight into Notion, your client needs a Notion connector with write access.
 
 ## Usage
 
@@ -58,7 +58,7 @@ Revise or translate an existing page:
 
 > Translate this into Chinese paragraph by paragraph. Don't summarize, and keep every figure and caption where it is.
 
-The skill first decides whether the job is a new page, a revision, or a translation, and that decides how much it changes. [SKILL.md](SKILL.md) describes the three modes.
+The skill first decides whether the job is a new page, a revision, a deepening of an existing page, or a translation, and that decides how much it changes. When deepening, it edits the original page in place instead of creating a parallel "deep version", and updates the signposts, summary tables, and references to match. [SKILL.md](SKILL.md) describes the four modes.
 
 ## What a page looks like
 
@@ -68,12 +68,16 @@ The [worked example](examples/figure-led-section.md) walks one section through a
 
 ## What's in the repo
 
-Files other than SKILL.md and the figure guide are written in Chinese.
+Files other than SKILL.md, the figure guide, and the crop helper are written in Chinese.
 
 - [SKILL.md](SKILL.md): the workflow for new pages, revisions, and translations. This is the file the assistant reads.
 - [Page patterns](references/page-patterns.md): title formula, the five-block opening, the running example, paper paragraphs, two caption forms, three kinds of table, the closing, and the series hub page.
 - [Visual execution](references/visual-execution.md): choosing, capturing, cropping, and crediting figures, plus rights and privacy checks.
+- [Number scope](references/number-scope.md): denominators, budgets, single run vs best-of-N, scoring, authors' own dev sets, versions, and what to do when the abstract and the tables disagree.
+- [Survey research](references/survey-research.md): choosing a topic, two research rounds, an evidence log, grouping routes, and an evidence-backed ending.
+- [Notion execution](references/notion-execution.md): block syntax, image uploads, deepening a page in place, checking the page after writing, and prompts for recurring series updates.
 - [Runbook](references/runbook.md): checks from input to delivery, with a five-minute dry run that needs no Notion access.
+- [PDF figure crop helper](scripts/crop_figure.py) (optional, needs PyMuPDF): crops one figure by its caption; every crop still needs a look before use.
 - [Single-question template](templates/research-note.md): from one question to a usable next step.
 - [Topic survey template](templates/topic-survey.md): several papers or approaches compared on one page.
 - [Worked example](examples/figure-led-section.md): one paragraph leads into a figure, then explains what the figure shows.
@@ -98,7 +102,7 @@ The skill says to delete facts it cannot source or mark them unverified, to labe
 
 ### Can I put figures from papers straight into my notes?
 
-Being publicly accessible is not the same as being free to republish. The skill checks each figure's license and credit requirements; when reuse is unclear, it links to the original or draws a schematic that doesn't copy the artwork. Screenshots are checked for names, IDs, and internal UI before upload.
+Being publicly accessible is not the same as being free to republish. The skill checks each figure's license and credit requirements. For arXiv papers the license is on the abstract page: CC BY, CC BY-SA and CC0 allow reuse with credit, while arXiv's default license does not. When reuse is unclear, it links to the original or draws its own schematic from the method description and labels it as not the paper's figure. Screenshots are checked for names, IDs, and internal UI before upload.
 
 ### Can it write notes in English?
 

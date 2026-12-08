@@ -44,7 +44,7 @@ npx skills add yuzhang-zhong/yuzhang-style-notion
 
 **不安装**：在对话里把 [SKILL.md](SKILL.md) 和要用的参考文件直接交给助手。
 
-技能没有运行时依赖，也不会自己连接或修改 Notion。想让助手直接写进 Notion，需要客户端另外接好 Notion 连接器，并给它写入权限。
+技能没有运行时依赖（可选的论文裁图脚本需要 PyMuPDF），也不会自己连接或修改 Notion。想让助手直接写进 Notion，需要客户端另外接好 Notion 连接器，并给它写入权限。
 
 ## 怎么用
 
@@ -58,7 +58,11 @@ npx skills add yuzhang-zhong/yuzhang-style-notion
 
 > 逐段翻译成英文，不做摘要，图和图注的位置不变。
 
-技能会先判断这是新写、改稿还是翻译，再决定动多少。三种模式的区别写在 [SKILL.md](SKILL.md)。
+在已有文章上加深：
+
+> 把这页做深入一点，再补几篇近一年的论文，直接改原页。
+
+技能会先判断这是新写、改稿、加深还是翻译，再决定动多少。加深时在原页上定点插入，不另开一个「深入版」页面，并把路标、汇总表、参考文献等跟着改掉。四种模式的区别写在 [SKILL.md](SKILL.md)。
 
 ## 一页笔记长什么样
 
@@ -71,7 +75,11 @@ npx skills add yuzhang-zhong/yuzhang-style-notion
 - [SKILL.md](SKILL.md)：新写、改稿和翻译的流程，助手实际读取的入口。
 - [页面写法细节](references/page-patterns.md)：标题公式、开头五块、贯穿全文的例子、论文段落的节奏、两种图注、三种表格、结尾和系列总页。
 - [图片执行手册](references/visual-execution.md)（英文）：怎么选图、截图、裁剪、署名，以及版权和隐私检查。
+- [数字口径清单](references/number-scope.md)：分母、预算、单次还是 best-of-N、计分方式、自建开发集、版本，以及摘要和正文对不上时怎么写。
+- [综述页怎么调研](references/survey-research.md)：选题标准、两轮调研、证据台账、路线分组和有证据的结尾。
+- [写进 Notion](references/notion-execution.md)：常用块写法、图片上传、在原页上加深、写完核对，以及定期更新一个系列的任务提示词。
 - [复现与验收清单](references/runbook.md)：从输入到交付的检查顺序，附一个不连 Notion 也能做的五分钟试跑。
+- [论文裁图脚本](scripts/crop_figure.py)（可选，需要 PyMuPDF）：按图注从 PDF 裁出一张图，裁完仍要逐张打开检查。
 - [单题笔记骨架](templates/research-note.md)：从一个问题写到能用的下一步。
 - [主题综述骨架](templates/topic-survey.md)：几篇论文、几条路线放在一页比较。
 - [完整示例](examples/figure-led-section.md)：一段话引出一张图，再解释图能说明什么。
@@ -96,7 +104,11 @@ npx skills add yuzhang-zhong/yuzhang-style-notion
 
 ### 论文里的图能直接放进笔记吗？
 
-能公开访问不等于可以转载。技能要求逐张核对许可证和署名要求；许可不清楚时只放链接，或者画一张不复制原图的示意图。截图上传前还要检查姓名、ID 和内部界面。
+能公开访问不等于可以转载。技能要求逐张核对许可证和署名要求：arXiv 论文在摘要页看许可，CC BY、CC BY-SA、CC0 可以署名后使用；arXiv 默认许可不等于允许转载。许可不清楚时只放链接，或者根据方法描述自己画一张示意图，并在图注里写明不是原图。截图上传前还要检查姓名、ID 和内部界面。
+
+### 能让它定期自动写一篇吗？
+
+可以配合客户端的定时任务使用。[写进 Notion](references/notion-execution.md) 最后一节列了任务提示词要写清的内容：父页面和已写主题、样板页、调研深度、语言、缺少 Notion 工具时停下，以及写完后的核对和汇报。
 
 ### 能写英文笔记吗？
 
