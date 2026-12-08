@@ -1,0 +1,27 @@
+# yuzhang-style-notion
+
+> An Agent Skill (SKILL.md) that helps AI assistants such as Claude Code, Codex, Cursor, and Gemini CLI write, revise, or translate research notes, paper walkthroughs, and literature reviews in a skimmable Notion style: one concrete question carries the page, original figures and real screenshots sit right after the paragraph that introduces them, and every number keeps its source, version, and limits. 中文：让 AI 助手把论文和研究材料整理成只扫标题、图和图注也能看懂主线的 Notion 研究笔记（论文笔记、论文精读、文献综述）。
+
+- Install for Claude Code: `git clone https://github.com/yuzhang-zhong/yuzhang-style-notion.git ~/.claude/skills/yuzhang-style-notion`
+- Install for other clients: `npx skills add yuzhang-zhong/yuzhang-style-notion` (add `-g` for a global install)
+- No runtime dependencies. It does not connect to or modify Notion by itself.
+- Modes: new research note, revision that keeps the author's structure and voice, paragraph-by-paragraph translation.
+- License: MIT. Author: Yuzhang Zhong.
+
+## Core
+
+- [SKILL.md](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/SKILL.md): the workflow the assistant follows for new pages, revisions, and translations
+- [Page patterns](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/page-patterns.md): title formula, five-block opening, running example, paper paragraphs, caption forms, tables, closing, series hub page (Chinese)
+- [Visual execution](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/visual-execution.md): choosing, capturing, crediting, and checking figures
+- [Runbook](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/runbook.md): checks from input to delivery and a five-minute dry run (Chinese)
+
+## Templates and examples
+
+- [Topic survey template](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/templates/topic-survey.md): several papers or approaches compared on one page (Chinese)
+- [Single-question template](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/templates/research-note.md): one question to a usable next step
+- [Worked example](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/examples/figure-led-section.md): one figure-led section end to end (Chinese)
+
+## Optional
+
+- [README (Chinese)](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.md)
+- [README (English)](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.en.md)

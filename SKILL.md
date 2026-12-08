@@ -1,6 +1,10 @@
 ---
 name: yuzhang-style-notion
-description: Write or revise Notion research notes, paper walkthroughs, technical explainers, and visual literature reviews in Yuzhang's style. Use when asked to follow the Harness Notion style, tell a coherent research story, or place real figures and screenshots where they explain the text. Preserve original structure, voice, and image anchors when translating or refreshing a page.
+description: Write, revise, or translate research notes, paper walkthroughs, literature reviews, and technical explainers in Yuzhang's Notion style. One concrete question carries the page, real paper figures and screenshots sit right after the paragraph they explain, and every number keeps its source, version, and limits. Use when asked for Yuzhang's style or the Harness study-note style, a readable or skimmable Notion research note, a figure-led paper walkthrough, a survey page that compares several papers, or 论文笔记、论文精读、文献综述、研究笔记. Preserve original structure, voice, and image anchors when revising or translating.
+license: MIT
+metadata:
+  author: Yuzhang Zhong
+  version: "1.0.0"
 ---
 
 # Yuzhang Style for Notion
@@ -20,7 +24,13 @@ Choose the mode:
 
 Open with a concrete tension a reader can picture. Give a short map of how the page answers it: a pipeline, a set of choices, or a before/after comparison. Use numbered H2s for major steps, H3s only when they earn another layer. Name sections for the question each answers, not just the paper or tool.
 
-For a core paper or case, cover what breaks, what the authors changed, what the reader can see, what the evidence supports, and what remains unresolved. Use natural paragraphs rather than stamping identical labels on every entry. Connect sections: explain why the previous approach leaves a question for the next one. Distinguish reporting from your own inference. Save adjacent work and version notes for a short list or a toggle; keep essential caveats in the main reading path.
+Title the page with the topic and the path it covers (`Topic: from A to B`). A new page opens in this order: the concrete scene → one orange-highlighted judgment → a figure of the scene → how this page differs from neighboring pages → one bold arrow line that maps the whole page. Keep the opening example alive: after a method, a table, or a set of numbers, return to it in a sentence or two. When a section has several subsections, start it with one signpost sentence saying how they divide the work.
+
+For a core paper or case, cover what breaks, what the authors changed, what the reader can see, what the evidence supports, and what remains unresolved. Put a source anchor with version and section right after the claim it supports (`[paper v2 §3]`). Keep the denominator, comparison group, and conditions next to each number, and add one sentence on what the result cannot be read as. Use natural paragraphs rather than stamping identical labels on every entry. Connect sections: explain why the previous approach leaves a question for the next one. Distinguish reporting from your own inference.
+
+Use a table only when three or more items share the same dimensions. After an evaluation table, say which conditions differ so it is not read as a leaderboard. Save adjacent work and version notes for a short list or a toggle; keep essential caveats in the main reading path.
+
+Close with what to try first: a controlled contrast, one metric for the benefit, one for the cost, a result that would rule the idea out, and whether it has been run. [Page patterns](references/page-patterns.md) shows each of these with examples, along with the hub page for a series of notes.
 
 Write in the requested language. In Chinese, keep ordinary rhythm and familiar technical terms where useful. Use brief sentences around important turns, longer ones when a mechanism needs them. Replace stock transitions and vague praise with the concrete action, result, or trade-off.
 
@@ -28,11 +38,13 @@ Write in the requested language. In Chinese, keep ordinary rhythm and familiar t
 
 For each core section, plan visuals for the moments where a reader needs to see the mechanism, the interface, the comparison, or the result. Use more than one when each answers a different question (e.g., workflow plus result); do not enforce a figure quota. Prefer paper figures, real interfaces, task sequences, appendix prompts, and source-backed charts over stock art or generated fillers.
 
-Use this order: **set up a question → place the figure → caption it → explain what to infer**. Keep the figure immediately after the paragraph that introduces it. Captions identify the figure and direct attention to the relevant panel/axis/UI action; the following prose interprets it and states the limit. Do not dump panels into a gallery or shrink them into unreadable grids. Use [Visual execution](references/visual-execution.md) for capture, rights, accessibility, and mobile checks.
+Use this order: **set up a question → place the figure → caption it → explain what to infer**. Keep the figure immediately after the paragraph that introduces it. Captions identify the figure and direct attention to the relevant panel/axis/UI action; the following prose interprets it and states the limit. An original figure's caption reads `[Author, year, Fig. N](link to the section): what to look at. Unmodified or cropped; license.` Your own schematic says it is self-drawn and not the paper's figure. Do not dump panels into a gallery or shrink them into unreadable grids. Use [Visual execution](references/visual-execution.md) for capture, rights, accessibility, and mobile checks.
 
 ## 4. Keep the layout quiet
 
 Use a readable single column and stable heading hierarchy. Keep each paragraph to one idea, but let related ideas sit together. Bold defining terms or a one-line process; use **orange highlight** sparingly for a distinction that prevents misreading and **yellow highlight** for a practical takeaway worth finding later. These are roles, not decorations or the only way meaning is conveyed. Use native Notion blocks when possible, avoid walls of callouts, and collapse references or long appendices, not core evidence.
+
+End with a collapsed H2 for references and version notes. Each entry gives authors, the bold title, venue and year, a link to the version actually used, and one line on whatever changes the reading: preprint or published, which version the numbers come from, or why a denominator differs from the main text.
 
 ## 5. Check the page as a reader
 
@@ -40,4 +52,4 @@ Read headings + figures + captions only; then read the full narrative. Verify an
 
 For a repeatable run, follow [the runbook and acceptance checks](references/runbook.md), including its no-assets dry run.
 
-Use [the template](templates/research-note.md) for a new draft and [the worked example](examples/figure-led-section.md) to see a section end to end. Neither replaces an existing user outline.
+Start a new draft from [the single-question template](templates/research-note.md), or from [the topic survey template](templates/topic-survey.md) when one page compares several papers or approaches. [The worked example](examples/figure-led-section.md) shows one section end to end. None of these replaces an existing user outline.
