@@ -1,119 +1,66 @@
-**简体中文** · [English](README.en.md)
+# Yuzhang Style for Notion
 
-# yuzhang-style-notion
+一个写研究笔记的 Agent Skill：**沿着一个问题讲清楚，把论文图放在读者正好需要它的地方。** 适合论文精读、主题综述，也能在原有笔记上补内容或做逐段翻译。
 
-一个 Agent Skill，让 Claude Code、Codex 等 AI 助手把论文和研究材料整理成**只扫标题、图和图注也能看懂主线**的 Notion 研究笔记：从一个具体问题开始，论文原图和真实截图放在刚讲到它的段落后面，每个数字都能查回来源和版本。
+[看例子](#example) · [安装与试用](#quickstart) · [SKILL.md](SKILL.md) · [English](README.en.md)
 
-[安装](#安装) · [怎么用](#怎么用) · [完整示例](examples/figure-led-section.md) · [常见问题](#常见问题)
+<a name="example"></a>
 
-![上下两条时间线执行相同的四步操作。上方在第三步选错文件时当场提示，下方等到最后的总结才提示。](assets/intervention-timing.svg)
+## 先看一个实际例子
 
-*技能自带的示意图，不是产品截图或实验结果。配这张图的那一节笔记见 [完整示例](examples/figure-led-section.md)。*
+这是我的 [Auto-Research Harness 中文笔记](https://yuzhang-zhong.github.io/blog/agent-harness-auto-research/zh/#a-%E6%A0%91%E6%90%9C%E7%B4%A2ai-scientist-v2)里讲树搜索的一段。写到实验执行，我想弄清的是：**一轮实验报错后，系统是从头重跑，还是只修出问题的那条分支？**
 
-## 它解决什么
+[![Auto-Research Harness 公开中文版的真实截图：上面一段话解释为什么实验会分叉，下面紧跟 AI Scientist-v2 的四阶段树搜索图和来源](examples/auto-research/public-notes-crop.jpg)](examples/auto-research/README.md)
 
-让 AI 整理一组论文，常拿到一份按论文罗列的摘要：每篇都是「背景、方法、结果」，图堆在文末或干脆没有，数字没有分母，作者的结论和 AI 的推断混在一起。读完知道每篇讲了什么，却说不清它们共同在回答什么。
+*截自原笔记的公开网页版。读图先看右下角：可运行的节点可以继续改进，报错的节点进入调试。图源：Yamada et al.，[AI Scientist-v2 v1，图 2](https://arxiv.org/html/2504.08066v1#S3.F2)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。*
 
-同样的材料，这个技能换一种排法：
+[读这一节的完整示例（附原图和试用材料） →](examples/auto-research/README.md) · [再看一篇：OSWorld 怎么确认任务做完了？](examples/osworld-note/README.md)
 
-| 常见的 AI 摘要 | 用这个技能 |
+## 用它写什么
+
+| 你手上有 | 这个 skill 会怎么处理 |
 | --- | --- |
-| 按论文顺序罗列 | 按读者的问题组织，每节回答一个不同的问题 |
-| 每篇套同样的小标题 | 讲清什么出了问题、作者改了什么、证据支持到哪里 |
-| 图集中在文末，或者没有图 | 图紧跟引出它的段落，图注说看哪里 |
-| 「准确率提升 13%」 | 带分母、对照组和版本，百分比和百分点分开 |
-| 结论和推断混写 | 作者报告的和自己的判断分开写 |
+| 一篇论文或几篇相关工作 | 先找读者想搞明白的问题。精读沿着机制讲；综述看几条路线分别解决了什么。 |
+| 一页已经写好的 Notion 笔记 | 接着原来的脉络改稿、补论文、补图，同步更新前后的引用，不另起一页。 |
+| 一篇要翻译的中文或英文笔记 | 逐段翻译，不压成摘要，保留原图、图注、链接和原来的对应关系。 |
 
-规则整理自作者长期写的研究笔记。公开版只包含通用写法和自制示例，不含任何私人 Notion 页面、截图或内部研究材料。
+写法只有一个主线：**提问 → 放图 → 告诉读者看哪 → 解释能得出什么。** 数值要能查回原文，研究结果、自己的判断和还没做的实验分开写。图文放在一起借鉴了[多媒体学习中的空间邻近原则](https://doi.org/10.1207/S15326985EP3801_6)，是排版上的取舍，并不代表这个 skill 已经经过阅读效果实验。
 
-## 安装
+<a name="quickstart"></a>
 
-**Claude Code**
+## 安装与试用
 
-```bash
-git clone https://github.com/yuzhang-zhong/yuzhang-style-notion.git ~/.claude/skills/yuzhang-style-notion
-```
-
-Windows PowerShell 里把 `~` 换成 `$HOME`。
-
-**Codex、Cursor、Gemini CLI 等其他客户端**：用 [skills](https://github.com/vercel-labs/skills) 命令行安装（需要 Node.js 22.20 或更高版本）。运行后选择装到哪个客户端；默认装进当前项目，加 `-g` 装到全局。
+用 [Skills CLI](https://github.com/vercel-labs/skills) 选你的客户端：
 
 ```bash
-npx skills add yuzhang-zhong/yuzhang-style-notion
+npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
 ```
 
-**不安装**：在对话里把 [SKILL.md](SKILL.md) 和要用的参考文件直接交给助手。
+安装后可以直接给助手下面这段。试用材料在[这里](examples/auto-research/input.md)，不需要连接 Notion：
 
-技能没有运行时依赖（可选的论文裁图脚本需要 PyMuPDF），也不会自己连接或修改 Notion。想让助手直接写进 Notion，需要客户端另外接好 Notion 连接器，并给它写入权限。
+```text
+用 yuzhang-style-notion 和 examples/auto-research/input.md，
+写一节中文笔记：一次实验失败之后，AI Scientist-v2 会怎么继续？
+用配套的论文图 2，图注告诉我看哪里。只输出 Markdown，不改 Notion。
+```
 
-## 怎么用
+如果没有安装器，把 [SKILL.md](SKILL.md) 连同材料直接交给助手也行。想写回 Notion，需要另有连接和目标页的编辑权限。
 
-新写一页：
+## 想继续用
 
-> 用 yuzhang-style-notion 整理这组论文。先说明它们共同在解决什么，再顺着问题讲。用原图或真实截图，把图放回对应的段落；图注告诉我看哪里。结果和我的判断分开写。
+- **准备材料：** [单篇精读模板](templates/research-note.md) · [主题综述模板](templates/topic-survey.md)
+- **检查质量：** [怎么做证据复核](references/evidence-pass.md) · [从输入到验收](references/runbook.md) · [怎么选图和署名](references/visual-execution.md)
+- **写进 Notion：** [原生块、图片和写入后检查](references/notion-execution.md)
 
-改已有的文章，或者翻译：
+<details>
+<summary>更多写法和素材说明</summary>
 
-> 保留我原来的脉络、图和语气，只修表述。
+[页面结构](references/page-patterns.md) · [数字口径](references/number-scope.md) · [综述检索](references/survey-research.md) · [无论文材料的短示例](examples/figure-led-section.md)
 
-> 逐段翻译成英文，不做摘要，图和图注的位置不变。
+<img src="assets/research-note-cover.webp" width="720" alt="编辑插画：散落的阅读材料整理为一张有图和图注的笔记页" />
 
-在已有文章上加深：
+*这张是 AI 生成的编辑插画，不是 Notion 截图或实验结果。上方示例是公开网页的真实截图。*
 
-> 把这页做深入一点，再补几篇近一年的论文，直接改原页。
+</details>
 
-技能会先判断这是新写、改稿、加深还是翻译，再决定动多少。加深时在原页上定点插入，不另开一个「深入版」页面，并把路标、汇总表、参考文献等跟着改掉。四种模式的区别写在 [SKILL.md](SKILL.md)。
-
-## 一页笔记长什么样
-
-开头五块：一个具体场景 → 一句橙色高亮的判断 → 一张图 → 和相邻页面的区别 → 一行加粗的流程。之后每节回答一个问题；讲到论文时按「提出问题 → 放图 → 图注 → 能推出什么、推不出什么」走，开头的例子在各节之间反复出现。结尾写一个马上能做的对照，参考文献和版本说明收进折叠块。
-
-[完整示例](examples/figure-led-section.md) 用一个虚构场景走完一节。[页面写法细节](references/page-patterns.md) 把标题、图注、表格和结尾的写法逐条列了出来。
-
-## 仓库里有什么
-
-- [SKILL.md](SKILL.md)：新写、改稿和翻译的流程，助手实际读取的入口。
-- [页面写法细节](references/page-patterns.md)：标题公式、开头五块、贯穿全文的例子、论文段落的节奏、两种图注、三种表格、结尾和系列总页。
-- [图片执行手册](references/visual-execution.md)（英文）：怎么选图、截图、裁剪、署名，以及版权和隐私检查。
-- [数字口径清单](references/number-scope.md)：分母、预算、单次还是 best-of-N、计分方式、自建开发集、版本，以及摘要和正文对不上时怎么写。
-- [综述页怎么调研](references/survey-research.md)：选题标准、两轮调研、证据台账、路线分组和有证据的结尾。
-- [写进 Notion](references/notion-execution.md)：常用块写法、图片上传、在原页上加深、写完核对，以及定期更新一个系列的任务提示词。
-- [复现与验收清单](references/runbook.md)：从输入到交付的检查顺序，附一个不连 Notion 也能做的五分钟试跑。
-- [论文裁图脚本](scripts/crop_figure.py)（可选，需要 PyMuPDF）：按图注从 PDF 裁出一张图，裁完仍要逐张打开检查。
-- [单题笔记骨架](templates/research-note.md)：从一个问题写到能用的下一步。
-- [主题综述骨架](templates/topic-survey.md)：几篇论文、几条路线放在一页比较。
-- [完整示例](examples/figure-led-section.md)：一段话引出一张图，再解释图能说明什么。
-
-## 常见问题
-
-### 和直接让 AI 总结论文有什么区别？
-
-总结回答「每篇讲了什么」。这个技能先找出几篇论文共同在回答的问题，按问题排顺序，再给每张图分配一个要回答的问题。数字要带来源、版本和口径，AI 自己的推断和作者的结论分开写。
-
-### 一定要用 Notion 吗？
-
-不用。写法本身是通用的，输出的 Markdown 也能放进 Obsidian、飞书文档、语雀或博客。橙色、黄色高亮和折叠块是 Notion 的原生块，换平台时换成对应的高亮和折叠语法。
-
-### 支持哪些 AI 客户端？
-
-能读取 `SKILL.md` 的客户端都能用，比如 Claude Code、Claude 应用、Codex、Cursor、Gemini CLI。不支持技能的聊天窗口，可以直接把 SKILL.md 的内容贴进去。
-
-### 会编造实验结果或数字吗？
-
-技能要求：找不到依据的事实删掉或标为未核实；自制示意图必须标明是示意；没看到实际渲染，就不说做过移动端检查。关键数字最后仍要由人对照原文核一遍。
-
-### 论文里的图能直接放进笔记吗？
-
-能公开访问不等于可以转载。技能要求逐张核对许可证和署名要求：arXiv 论文在摘要页看许可，CC BY、CC BY-SA、CC0 可以署名后使用；arXiv 默认许可不等于允许转载。许可不清楚时只放链接，或者根据方法描述自己画一张示意图，并在图注里写明不是原图。截图上传前还要检查姓名、ID 和内部界面。
-
-### 能让它定期自动写一篇吗？
-
-可以配合客户端的定时任务使用。[写进 Notion](references/notion-execution.md) 最后一节列了任务提示词要写清的内容：父页面和已写主题、样板页、调研深度、语言、缺少 Notion 工具时停下，以及写完后的核对和汇报。
-
-### 能写英文笔记吗？
-
-能。技能按你要求的语言写；翻译时逐段对应，保留图的顺序、链接和数值口径。
-
-## 许可与引用
-
-[MIT](LICENSE)。在文章或项目里引用时，可以用仓库页面右侧的「Cite this repository」，信息来自 [CITATION.cff](CITATION.cff)。
+[MIT](LICENSE) · [引用](CITATION.cff)。示例中的论文图按图注标明的许可使用。
