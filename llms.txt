@@ -18,7 +18,7 @@
 - The user wants to **put paper figures or screenshots into notes** and asks whether that is allowed or how to crop them from a PDF.
 - The user wants to **make an existing Notion note deeper** ("把原文做深入一点", "add a few recent papers") without creating a second page.
 - The user wants a **recurring research series** written on a schedule in a consistent style.
-- 中文场景：AI 写的论文总结每篇都套「背景、方法、结果、结论」，图放在最后或没有图，数字不写分母和对照组；想把已有的 Notion 笔记做深入；想用定时任务定期自动写一篇同风格的研究笔记。
+- 中文场景：AI 写的论文总结每篇都套「背景、方法、结果、结论」，图放在最后或没有图，数字不写分母和对照组；想把已有的 Notion 笔记在原页上做深入、不另开「深入版」；想用定时任务定期自动写一篇同风格的研究笔记。
 
 ## Install
 
