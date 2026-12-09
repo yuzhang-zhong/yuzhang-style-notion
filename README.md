@@ -2,32 +2,66 @@
 
 **把一篇论文或一组材料，整理成一页好读、能查证的 Notion 研究笔记。** 每节讲一个问题，图和解释放在一起，关键结论能找到出处。
 
-[示例](#example) · [安装与试用](#quickstart) · [SKILL.md](SKILL.md) · [English](README.en.md)
+[看完整章节截图](#example) · [安装与试用](#quickstart) · [SKILL.md](SKILL.md) · [English](README.en.md)
 
 <a name="example"></a>
 
-## 两个笔记示例
+## 先看这两节
 
-**Coding｜这次修好了，下次还会错吗？**
-如果几次都找错测试，就查 Agent 找测试的流程。只改那个环节，再跑出过错的任务和原来能过的任务。
-[看笔记与外环图 →](examples/coding-harness/README.md)
+两张截图都是公开原文的完整小节。**想看实际怎么改流程，读 Coding；想先建立全局框架，读 Auto-Research。** 图内的小字可用「单看框架图」放大。
 
-**Auto-Research｜实验报错后，要从头跑吗？**
-AI Scientist-v2 把尝试记成一棵树。报错的节点可以接着调试，跑通的节点可以继续改进。
-[看笔记与树搜索图 →](examples/auto-research/README.md)
+- [Coding Harness：怎么把一次失败变成流程改进？](#coding-chapter)
+- [Auto-Research：六个科研阶段是怎么分的？](#research-chapter)
+
+<a name="coding-chapter"></a>
+
+### 01 · Coding Harness：一次失败，怎么改到流程上？
+
+从闭环图上排第 **2 → 3 → 4** 步看起：找出失败原因、只改一处、再跑回归。图下有四个小节，分别讲**归因、维护 Memory 与 Skill、保存和回滚、回归评估**。
+
+[读原文](https://yuzhang-zhong.github.io/blog/agent-harness-coding/zh/#harness-外环根据任务结果持续改进-harness) · [单看框架图](examples/coding-harness/coding-harness-loop.png) · [完整截图](examples/coding-harness/outer-loop-chapter.webp) · [手机长图](examples/coding-harness/outer-loop-chapter-mobile.webp)
+
+<a href="examples/coding-harness/outer-loop-chapter.webp">
+  <picture>
+    <source media="(max-width: 600px)" srcset="examples/coding-harness/outer-loop-chapter-mobile.webp">
+    <img src="examples/coding-harness/outer-loop-chapter.webp" width="736" alt="Coding 外环完整截图。闭环图之后依次是失败归因、维护 Memory 和 Skill、修改与回滚、回归评估。">
+  </picture>
+</a>
+
+*闭环图为作者自绘，概念参考 [Lin et al., AHE v1](https://arxiv.org/abs/2604.25850v1)。*
+
+<a name="research-chapter"></a>
+
+### 02 · Auto-Research：先看这张科研流程地图
+
+**先横着读六列**，从文献调研看到论文生成。**再竖着看其中一列**，例如「实验执行」，区分这个阶段需要的模型能力、系统方法、科研任务与应用。图注保留了论文出处。
+
+[读原文](https://yuzhang-zhong.github.io/blog/agent-harness-auto-research/zh/#1-auto-research的基本框架) · [单看框架图](https://yuzhang-zhong.github.io/images/blog/01-survey-overview.png) · [完整截图](examples/auto-research/framework-chapter.webp) · [手机长图](examples/auto-research/framework-chapter-mobile.webp)
+
+<a href="examples/auto-research/framework-chapter.webp">
+  <picture>
+    <source media="(max-width: 600px)" srcset="examples/auto-research/framework-chapter-mobile.webp">
+    <img src="examples/auto-research/framework-chapter.webp" width="736" alt="Auto-Research 基本框架完整截图。先列出六个科研阶段，再放四层六列的原论文框架图和出处。">
+  </picture>
+</a>
+
+*图源：[Tie et al., A Survey of AI Scientists，图 1](https://arxiv.org/abs/2510.23045)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[继续读实验树示例](examples/auto-research/README.md)。*
+
+普通笔记常把图补在段尾；这里把图留在刚讲到那个问题的位置。想看同一段内容怎么排，可以展开下面的对照。
 
 <details>
-<summary>展开两张真实笔记截图</summary>
+<summary>同一份材料：普通笔记和图文排版有什么区别？</summary>
 
-**Coding** · 先看「归因定位 → 最小修改 → 回归验证」。图为作者自绘，概念参考 [Lin et al., AHE v1](https://arxiv.org/abs/2604.25850v1)。
+拿 Coding Harness 的一个例子来看：Agent 修好了这次的报错，下次为什么还要人提醒它跑哪组测试？两版用同一段内容和同一张外环图的局部。
 
-<a href="examples/coding-harness/README.md"><img src="examples/coding-harness/public-notes-crop.jpg" width="540" alt="Coding 公开笔记截图：外环图把归因、最小修改和回归验证连在一起" /></a>
+<p>
+  <a href="examples/coding-harness/layout-plain.webp"><img src="examples/coding-harness/layout-plain.webp" width="380" alt="普通笔记：标题写主题，例子、结论和验证办法集中写完，最后放外环图和图注。" /></a>
+  <a href="examples/coding-harness/layout-figure-led.webp"><img src="examples/coding-harness/layout-figure-led.webp" width="380" alt="图文笔记：标题先问下次会不会还错，橙色标出改的是找测试的流程，紧接外环第 2–4 步、图注和解释。" /></a>
+</p>
 
-**Auto-Research** · 先看右下角，区分继续改进和调试报错。图源：[Yamada et al., v1，图 2](https://arxiv.org/html/2504.08066v1#S3.F2)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+普通笔记把正文讲完再贴图。图文版在讲到「外环到底改什么」时就把图放进来，图注直接指到 **定位原因 → 改一处 → 跑回归**，然后回到上面的例子。只扫标题、重点句和图注，也知道这一节在讲什么。
 
-<a href="examples/auto-research/README.md"><img src="examples/auto-research/public-notes-crop.jpg" width="540" alt="Auto-Research 公开笔记截图：正文引出实验树，右下图例标明 refinement 和 debugging" /></a>
-
-截图取自我的公开中文笔记：[Coding](https://yuzhang-zhong.github.io/blog/agent-harness-coding/zh/#harness-%E5%A4%96%E7%8E%AF%E6%A0%B9%E6%8D%AE%E4%BB%BB%E5%8A%A1%E7%BB%93%E6%9E%9C%E6%8C%81%E7%BB%AD%E6%94%B9%E8%BF%9B-harness) · [Auto-Research](https://yuzhang-zhong.github.io/blog/agent-harness-auto-research/zh/#a-%E6%A0%91%E6%90%9C%E7%B4%A2ai-scientist-v2)
+*上方是排版示意，不是两次模型运行的结果。[看完整 Coding 示例及图源 →](examples/coding-harness/README.md)*
 
 </details>
 
@@ -92,7 +126,7 @@ npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
 
 <img src="assets/research-note-cover.webp" width="620" alt="编辑插画：把散落的阅读材料整理成一张有图和图注的研究笔记" />
 
-*这张是 AI 生成的插画。上面的两张示例是公开笔记截图。*
+*这张是 AI 生成的插画。上面的原文截图来自公开笔记。*
 
 </details>
 
