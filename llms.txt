@@ -18,16 +18,19 @@
 - The user wants to **put paper figures or screenshots into notes** and asks whether that is allowed or how to crop them from a PDF.
 - The user wants to **make an existing Notion note deeper** ("把原文做深入一点", "add a few recent papers") without creating a second page.
 - The user wants a **recurring research series** written on a schedule in a consistent style.
+- 中文场景：AI 写的论文总结每篇都套「背景、方法、结果、结论」，图放在最后或没有图，数字不写分母和对照组；想把已有的 Notion 笔记做深入；想用定时任务定期自动写一篇同风格的研究笔记。
 
 ## Install
 
 ```bash
 git clone https://github.com/yuzhang-zhong/yuzhang-style-notion.git ~/.claude/skills/yuzhang-style-notion
-npx skills add yuzhang-zhong/yuzhang-style-notion
+npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
 ```
 
 ## Examples (Chinese, built on CC BY 4.0 arXiv papers)
 
+- [Auto-Research worked note](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/auto-research): an excerpt from the author's public notes with a licensed AI Scientist-v2 figure, plus fixed inputs to rerun it
+- [OSWorld worked note and inputs](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/osworld-note): how OSWorld checks that a task is done; one real paper and a licensed figure, no Notion account required
 - [Paper walkthrough: SWE-agent](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/swe-agent-walkthrough): a full page with four cropped figures and a table mapping the abstract's 12.5%, the introduction's 10.7 points, and the results' 64% back to cells in Table 1
 - [Before and after](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/before-after): a Background / Method / Results summary rewritten in this style
 - [Deepen in place](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/deepen-in-place): adding SWE-bench to the SWE-agent page with an edit list and synced references
@@ -41,6 +44,7 @@ npx skills add yuzhang-zhong/yuzhang-style-notion
 - [Number scope](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/number-scope.md): denominators, budgets, best-of-N, versions, abstract-vs-table mismatches (Chinese)
 - [Survey research](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/survey-research.md): two research rounds, evidence log, grouping (Chinese)
 - [Notion execution](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/notion-execution.md): block syntax, image uploads, in-place deepening, checks, recurring updates (Chinese)
+- [Evidence pass](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/evidence-pass.md): claim → source version and location → scope → figure rights, checked before delivery (Chinese)
 - [Runbook](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/references/runbook.md): checks from input to delivery and a five-minute dry run (Chinese)
 - [Topic survey template](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/templates/topic-survey.md) · [Single-question template](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/templates/research-note.md)
 - [PDF figure crop script](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/scripts/crop_figure.py): optional, needs PyMuPDF

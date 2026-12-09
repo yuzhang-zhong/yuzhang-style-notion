@@ -20,6 +20,10 @@
 - **可读：** 小屏依旧能辨认关键标签；看不到的渲染或拿不到的资产列为未核实。
 - **停止条件：** 先修影响事实、主线或读图的问题；这些通过后停止加图、加色或反复润色。需要访问权限或授权的事明确标出，不临时换成公开发布。
 
+## 用一篇真论文复跑
+
+[Auto-Research](../examples/auto-research/README.md)和 [OSWorld](../examples/osworld-note/README.md) 示例附有固定版本、输入、图和验收问题。先写 Markdown，再按[证据复核](evidence-pass.md)检查图注与论断；不需要连接 Notion。
+
 ## 五分钟试跑（不用连接 Notion）
 
 用 [示例图](../assets/intervention-timing.svg) 和这份输入开一个新草稿：
