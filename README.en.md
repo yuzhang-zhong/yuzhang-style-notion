@@ -12,6 +12,8 @@ An Agent Skill for Claude Code, Codex, and other assistants. Turn papers, figure
 
 ## What a note looks like
 
+The [Coding Harness note](examples/coding-harness/README.md) uses the author’s original diagram to explain when to fix a single task and when to change the process across tasks.
+
 The [Auto-Research Harness example in Chinese](examples/auto-research/README.md) includes a genuine screenshot of the public edition of my original notes.
 
 In my [Computer-Use Agent Harness](https://yuzhang-zhong.github.io/blog/agent-harness-computer-use/) notes, I started with a practical question about OSWorld: **If an agent says it's done, how does the benchmark know it actually changed the file?** That gives you a reason to look at Figure 2 and an idea of which part to follow.

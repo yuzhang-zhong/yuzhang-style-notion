@@ -29,6 +29,7 @@ npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
 
 ## Examples (Chinese, built on CC BY 4.0 arXiv papers)
 
+- [Coding Harness worked note](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/coding-harness): when to fix one task and when to change the harness across tasks; the author's own diagram, a public screenshot, and reusable inputs
 - [Auto-Research worked note](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/auto-research): an excerpt from the author's public notes with a licensed AI Scientist-v2 figure, plus fixed inputs to rerun it
 - [OSWorld worked note and inputs](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/osworld-note): how OSWorld checks that a task is done; one real paper and a licensed figure, no Notion account required
 - [Paper walkthrough: SWE-agent](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/swe-agent-walkthrough): a full page with four cropped figures and a table mapping the abstract's 12.5%, the introduction's 10.7 points, and the results' 64% back to cells in Table 1
