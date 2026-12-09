@@ -85,7 +85,13 @@ def crop(page, cap, caption_above, top_min):
         rules = [d["rect"] for d in page.get_drawings()]
         rules = [r for r in rules if r.height < 2 and r.width > 0.3 * (cx1 - cx0) and in_col(r) and cap_bot < r.y0 < bot]
         if rules:
-            bot = max(r.y1 for r in rules) + 2
+            last = max(rules, key=lambda r: r.y1)
+            over = lambda b: b[2] > last.x0 and b[0] < last.x1
+            # only a closing rule: no row starts right under it and no text block straddles it
+            rows_below = any(in_col(b) and over(b) and last.y1 - 1 <= b[1] <= last.y1 + 5 for b in blocks)
+            straddles = any(in_col(b) and over(b) and b[1] < last.y0 - 1 and b[3] > last.y1 + 1 for b in blocks)
+            if not rows_below and not straddles:
+                bot = last.y1 + 2
     else:
         above_body = [b[3] for b in body if b[3] <= cap[1] - 2]
         top = max(above_body, default=top_min)
@@ -97,10 +103,13 @@ def crop(page, cap, caption_above, top_min):
             top = min(r.y0 for r in art) - 4
         bot = cap_bot
     top = max(top, top_min)
-    # trim side margins to the text and art inside the crop (ignores the arXiv side stamp)
+    # trim side margins to the text and art inside the crop, ignoring a side stamp such as arXiv's
+    # (a tall, narrow text block in the page margin); artwork that reaches the margin is kept
+    stamp = lambda b: b[2] < 45 or (b[2] - b[0] < 40 and b[3] - b[1] > 4 * (b[2] - b[0]) and b[0] < 45)
     art = [pymupdf.Rect(i["bbox"]) for i in page.get_image_info()] + [d["rect"] for d in page.get_drawings()]
-    xs = [(b[0], b[2]) for b in blocks if in_col(b) and b[1] < bot and b[3] > top and b[0] > 45]
-    xs += [(r.x0, r.x1) for r in art if in_col(r) and r.y0 < bot and r.y1 > top and r.x0 > 45 and r.width > 2]
+    xs = [(b[0], b[2]) for b in blocks if in_col(b) and b[1] < bot and b[3] > top and not stamp(b)]
+    page_box = page.rect + (-1, -1, 1, 1)                # art spilling off the page is a clip or background
+    xs += [(r.x0, r.x1) for r in art if in_col(r) and r.y0 < bot and r.y1 > top and r.width > 2 and r in page_box]
     if xs:
         cx0, cx1 = max(cx0, min(x for x, _ in xs) - 6), min(cx1, max(x for _, x in xs) + 6)
     return pymupdf.Rect(cx0, top, cx1, bot + 3)
