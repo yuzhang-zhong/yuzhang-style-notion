@@ -6,29 +6,48 @@
 
 <a name="example"></a>
 
-## 真实笔记：看完一整节
+## 先看这两节
 
-我写研究笔记时，会先交代这一节在回答什么，再把图放到读者正好需要它的地方。下面是我的公开中文笔记原文，按完整章节截取。每张图单独排一行，点击可看原尺寸。
+两张截图都是公开原文的完整小节。**想看实际怎么改流程，读 Coding；想先建立全局框架，读 Auto-Research。** 图内的小字可用「单看框架图」放大。
 
-### Coding Harness：一次任务修好了，怎么把经验留给下一次？
+- [Coding Harness：怎么把一次失败变成流程改进？](#coding-chapter)
+- [Auto-Research：六个科研阶段是怎么分的？](#research-chapter)
 
-这一整节从外环闭环图讲起，依次展开**失败归因、Memory 和 Skill、修改与回滚、回归评估**。可以顺着图里的步骤，往下读每一步在实际流程里怎么做。
+<a name="coding-chapter"></a>
 
-[打开原文的「Harness 外环」](https://yuzhang-zhong.github.io/blog/agent-harness-coding/zh/#harness-外环根据任务结果持续改进-harness) · [看原尺寸长图](examples/coding-harness/outer-loop-chapter.webp)
+### 01 · Coding Harness：一次失败，怎么改到流程上？
 
-<a href="examples/coding-harness/outer-loop-chapter.webp"><img src="examples/coding-harness/outer-loop-chapter.webp" width="736" alt="Coding Harness 外环章节完整截图，包含七步闭环框架图、图注，以及失败归因、维护 Memory 和 Skill、修改与回滚、回归评估四个小节。" /></a>
+从闭环图上排第 **2 → 3 → 4** 步看起：找出失败原因、只改一处、再跑回归。图下有四个小节，分别讲**归因、维护 Memory 与 Skill、保存和回滚、回归评估**。
+
+[读原文](https://yuzhang-zhong.github.io/blog/agent-harness-coding/zh/#harness-外环根据任务结果持续改进-harness) · [单看框架图](examples/coding-harness/coding-harness-loop.png) · [完整截图](examples/coding-harness/outer-loop-chapter.webp) · [手机长图](examples/coding-harness/outer-loop-chapter-mobile.webp)
+
+<a href="examples/coding-harness/outer-loop-chapter.webp">
+  <picture>
+    <source media="(max-width: 600px)" srcset="examples/coding-harness/outer-loop-chapter-mobile.webp">
+    <img src="examples/coding-harness/outer-loop-chapter.webp" width="736" alt="Coding 外环完整截图。闭环图之后依次是失败归因、维护 Memory 和 Skill、修改与回滚、回归评估。">
+  </picture>
+</a>
 
 *闭环图为作者自绘，概念参考 [Lin et al., AHE v1](https://arxiv.org/abs/2604.25850v1)。*
 
-### Auto-Research：自动科研的阶段怎么串起来？
+<a name="research-chapter"></a>
 
-这节先用一行箭头串起六个科研阶段，再用综述的 4×6 矩阵说明：每个阶段可以从哪些层面去看。图注紧贴图，方便查回论文。
+### 02 · Auto-Research：先看这张科研流程地图
 
-[打开原文的「Auto-Research 的基本框架」](https://yuzhang-zhong.github.io/blog/agent-harness-auto-research/zh/#1-auto-research的基本框架) · [看原尺寸长图](examples/auto-research/framework-chapter.webp) · [继续读实验树示例](examples/auto-research/README.md)
+**先横着读六列**，从文献调研看到论文生成。**再竖着看其中一列**，例如「实验执行」，区分这个阶段需要的模型能力、系统方法、科研任务与应用。图注保留了论文出处。
 
-<a href="examples/auto-research/framework-chapter.webp"><img src="examples/auto-research/framework-chapter.webp" width="736" alt="Auto-Research 基本框架章节完整截图，包含科研六阶段流程、综述的四层六阶段框架图、原论文署名和图注。" /></a>
+[读原文](https://yuzhang-zhong.github.io/blog/agent-harness-auto-research/zh/#1-auto-research的基本框架) · [单看框架图](https://yuzhang-zhong.github.io/images/blog/01-survey-overview.png) · [完整截图](examples/auto-research/framework-chapter.webp) · [手机长图](examples/auto-research/framework-chapter-mobile.webp)
 
-*图源：[Tie et al., A Survey of AI Scientists，图 1](https://arxiv.org/abs/2510.23045)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。*
+<a href="examples/auto-research/framework-chapter.webp">
+  <picture>
+    <source media="(max-width: 600px)" srcset="examples/auto-research/framework-chapter-mobile.webp">
+    <img src="examples/auto-research/framework-chapter.webp" width="736" alt="Auto-Research 基本框架完整截图。先列出六个科研阶段，再放四层六列的原论文框架图和出处。">
+  </picture>
+</a>
+
+*图源：[Tie et al., A Survey of AI Scientists，图 1](https://arxiv.org/abs/2510.23045)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[继续读实验树示例](examples/auto-research/README.md)。*
+
+普通笔记常把图补在段尾；这里把图留在刚讲到那个问题的位置。想看同一段内容怎么排，可以展开下面的对照。
 
 <details>
 <summary>同一份材料：普通笔记和图文排版有什么区别？</summary>
