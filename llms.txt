@@ -27,6 +27,7 @@
 - [Single-question template](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/templates/research-note.md): one question to a usable next step
 - [Worked example](https://raw.githubusercontent.com/yuzhang-zhong/yuzhang-style-notion/main/examples/figure-led-section.md): one figure-led section end to end (Chinese)
 
+- [Coding Harness worked note](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/coding-harness): a Chinese note with the author’s diagram, public screenshot, and reusable inputs
 - [Auto-Research worked note](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/auto-research): Chinese example with a public excerpt and a licensed paper figure
 - [OSWorld worked note and inputs](https://github.com/yuzhang-zhong/yuzhang-style-notion/tree/main/examples/osworld-note): one real paper and a licensed figure; no Notion account required
 
