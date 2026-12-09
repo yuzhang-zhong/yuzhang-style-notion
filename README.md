@@ -1,36 +1,37 @@
 # Yuzhang Style for Notion
 
-一个整理研究笔记的 Agent Skill。把论文、图和零散想法写成一篇**扫一遍标题、图和图注就知道在讲什么，细读还能查回原文**的笔记。
+**把一篇论文或一组材料，整理成一页好读、能查证的 Notion 研究笔记。** 每节讲一个问题，图和解释放在一起，关键结论能找到出处。
 
-[看笔记示例](#example) · [安装与试用](#quickstart) · [SKILL.md](SKILL.md) · [English](README.en.md)
+[示例](#example) · [安装与试用](#quickstart) · [SKILL.md](SKILL.md) · [English](README.en.md)
 
 <a name="example"></a>
 
-## 笔记示例
+## 两个笔记示例
 
-### 01 · Coding Agent Harness：这次修好了，下次还会错吗？
+**Coding｜这次修好了，下次还会错吗？**
+如果几次都找错测试，就查 Agent 找测试的流程。只改那个环节，再跑出过错的任务和原来能过的任务。
+[看笔记与外环图 →](examples/coding-harness/README.md)
 
-修好一个 bug，是把这次任务完成；如果几次任务都在同一个环节失败，可能该改的是 Agent 找文件、拿上下文或者做验证的方式。这里用「任务内环」和「Harness 外环」把两件事拆开讲。
+**Auto-Research｜实验报错后，要从头跑吗？**
+AI Scientist-v2 把尝试记成一棵树。报错的节点可以接着调试，跑通的节点可以继续改进。
+[看笔记与树搜索图 →](examples/auto-research/README.md)
 
-<a href="examples/coding-harness/README.md"><img src="examples/coding-harness/public-notes-crop.jpg" width="540" alt="Coding 笔记公开中文版的截图：作者自绘外环，从失败归因、最小修改和回归验证，到观测结果并决定推广或回滚" /></a>
+<details>
+<summary>展开两张真实笔记截图</summary>
 
-**读图先看第 2 → 4 步：** 找到哪个环节反复出错，只改那一处，再跑原先失败的任务和原来能过的任务。**一题修好，不代表整套流程变好了。** 图为作者自绘，参考 [Lin et al., AHE v1](https://arxiv.org/abs/2604.25850v1)。
+**Coding** · 先看「归因定位 → 最小修改 → 回归验证」。图为作者自绘，概念参考 [Lin et al., AHE v1](https://arxiv.org/abs/2604.25850v1)。
 
-[看完整示例与原图](examples/coding-harness/README.md) · [读中文原文](https://yuzhang-zhong.github.io/blog/agent-harness-coding/zh/#harness-%E5%A4%96%E7%8E%AF%E6%A0%B9%E6%8D%AE%E4%BB%BB%E5%8A%A1%E7%BB%93%E6%9E%9C%E6%8C%81%E7%BB%AD%E6%94%B9%E8%BF%9B-harness)
+<a href="examples/coding-harness/README.md"><img src="examples/coding-harness/public-notes-crop.jpg" width="540" alt="Coding 公开笔记截图：外环图把归因、最小修改和回归验证连在一起" /></a>
 
-### 02 · Auto-Research Harness：实验报错后，下一步怎么走？
+**Auto-Research** · 先看右下角，区分继续改进和调试报错。图源：[Yamada et al., v1，图 2](https://arxiv.org/html/2504.08066v1#S3.F2)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 
-读 AI Scientist-v2 时，先问一个具体问题：一轮实验报错以后，是从头重跑，还是接着修那条分支？有了这个问题，四阶段的树搜索图就有了读法。
+<a href="examples/auto-research/README.md"><img src="examples/auto-research/public-notes-crop.jpg" width="540" alt="Auto-Research 公开笔记截图：正文引出实验树，右下图例标明 refinement 和 debugging" /></a>
 
-<a href="examples/auto-research/README.md"><img src="examples/auto-research/public-notes-crop.jpg" width="540" alt="Auto-Research 笔记公开中文版的截图：一段文字引出论文图 2，右下图例区分 refinement 和 debugging" /></a>
+截图取自我的公开中文笔记：[Coding](https://yuzhang-zhong.github.io/blog/agent-harness-coding/zh/#harness-%E5%A4%96%E7%8E%AF%E6%A0%B9%E6%8D%AE%E4%BB%BB%E5%8A%A1%E7%BB%93%E6%9E%9C%E6%8C%81%E7%BB%AD%E6%94%B9%E8%BF%9B-harness) · [Auto-Research](https://yuzhang-zhong.github.io/blog/agent-harness-auto-research/zh/#a-%E6%A0%91%E6%90%9C%E7%B4%A2ai-scientist-v2)
 
-**读图先看右下角：** 能跑通的节点可以继续改进，报错的节点可以进入调试。这张图解释的是搜索怎么组织，不是性能结果。图源：[Yamada et al., v1，图 2](https://arxiv.org/html/2504.08066v1#S3.F2)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+</details>
 
-[看完整示例与原图](examples/auto-research/README.md) · [读中文原文](https://yuzhang-zhong.github.io/blog/agent-harness-auto-research/zh/#a-%E6%A0%91%E6%90%9C%E7%B4%A2ai-scientist-v2)
-
-两张截图都取自我的公开笔记网页版，只截了正文相关部分。另有一篇短例子：[OSWorld 怎么确认 Agent 真做完了？](examples/osworld-note/README.md)。更多示例：[SWE-agent 精读、改稿前后、在原页上加深](examples/README.md)。
-
-## 它怎么整理一页笔记
+## 这个 skill 会整理什么
 
 1. **先写清读者想弄明白什么。** 一篇精读可以沿一个机制讲；读几篇论文时，按它们在解决的问题或各自的局限组织，不轮流念摘要。
 2. **等读者需要图的时候再放图。** 上一段把问题立住，图注指向要看的箭头、面板或对照条件，下一段继续解释。图文相邻参考了[多媒体学习中的空间邻近原则](https://doi.org/10.1207/S15326985EP3801_6)；这是排版依据，不是这个 skill 的效果评测。
@@ -87,7 +88,7 @@ npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
 <details>
 <summary>更多参考</summary>
 
-[页面结构](references/page-patterns.md) · [数字口径](references/number-scope.md) · [综述检索](references/survey-research.md) · [无论文材料的短例子](examples/figure-led-section.md) · [按图注裁论文图的脚本](scripts/crop_figure.py)
+[页面结构](references/page-patterns.md) · [数字口径](references/number-scope.md) · [综述检索](references/survey-research.md) · [OSWorld 短例子](examples/osworld-note/README.md) · [更多示例](examples/README.md) · [按图注裁论文图](scripts/crop_figure.py)
 
 <img src="assets/research-note-cover.webp" width="620" alt="编辑插画：把散落的阅读材料整理成一张有图和图注的研究笔记" />
 
