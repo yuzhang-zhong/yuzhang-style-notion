@@ -22,7 +22,7 @@ In my [Computer-Use Agent Harness](https://yuzhang-zhong.github.io/blog/agent-ha
 
 *Xie et al., 2024, [OSWorld v2, Figure 2](https://arxiv.org/html/2404.07972v2#S2.F2), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped from the paper page; figure content unchanged. Look for the evaluator on the right: it checks the state after the task, rather than asking the agent whether it succeeded.*
 
-The paragraph after the image gives the limit: this is how **OSWorld** checks outcomes; it doesn't give us one scoring rule for every desktop task. [Read the worked note and try it yourself →](examples/osworld-note/README.en.md)
+The paragraph after the image gives the limit: this is how **OSWorld** checks outcomes; it doesn't give us one scoring rule for every desktop task. [Read the worked note and try it yourself →](examples/osworld-note/README.en.md) · [More examples (Chinese): a full SWE-agent walkthrough, a before-and-after rewrite, and in-place deepening](examples/README.md)
 
 ## What the skill does
 
@@ -66,7 +66,7 @@ Expect one Markdown section you can read on its own: a question, an attributed f
 - [Single-question note](templates/research-note.md) · [Topic survey](templates/topic-survey.md)
 - [Page patterns](references/page-patterns.md) · [Visual execution](references/visual-execution.md) · [Number scope](references/number-scope.md)
 - [Survey research](references/survey-research.md) · [Notion execution](references/notion-execution.md)
-- [Runbook and acceptance checks](references/runbook.md) · [Evidence review](references/evidence-pass.md) · [Short fictional example](examples/figure-led-section.md)
+- [Runbook and acceptance checks](references/runbook.md) · [Evidence review](references/evidence-pass.md) · [Short fictional example](examples/figure-led-section.md) · [Crop a paper figure by its caption](scripts/crop_figure.py)
 
 
 <img src="assets/research-note-cover.webp" width="720" alt="Editorial illustration of loose reading material becoming a note with a figure and its caption" />

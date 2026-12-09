@@ -4,7 +4,7 @@ description: Write, revise, or translate research notes, paper walkthroughs, lit
 license: MIT
 metadata:
   author: Yuzhang Zhong
-  version: "1.1.1"
+  version: "1.2.0"
 ---
 
 # Yuzhang Style for Notion
@@ -57,4 +57,4 @@ Read headings + figures + captions only; then read the full narrative. Verify an
 
 Before delivery, ask three questions: Can the reader find the main point from headings and captions alone? Can they trace each consequential claim back to a pinned source? Would anything in the screenshot be surprising to show this audience? For a repeatable run, follow [the runbook and acceptance checks](references/runbook.md). The [Auto-Research example](examples/auto-research/README.md) and [OSWorld example](examples/osworld-note/README.md) include their inputs and worked, figure-led notes.
 
-Start a new draft from [the single-question template](templates/research-note.md), or from [the topic survey template](templates/topic-survey.md) when one page compares several papers or approaches. [The worked example](examples/figure-led-section.md) shows one section end to end. None of these replaces an existing user outline.
+Start a new draft from [the single-question template](templates/research-note.md), or from [the topic survey template](templates/topic-survey.md) when one page compares several papers or approaches. [The worked example](examples/figure-led-section.md) shows one section end to end; [examples/](examples/README.md) has a full paper walkthrough, a before-and-after revision, and an in-place deepening, all built on CC BY papers. None of these replaces an existing user outline.
