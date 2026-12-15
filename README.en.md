@@ -8,7 +8,7 @@ An Agent Skill for Claude Code, Codex, and other assistants. Turn papers, figure
 
 </div>
 
-[Where should a paper’s figure go in a Notion research note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
+[Compare note layouts](https://yuzhang-zhong.github.io/yuzhang-style-notion/#exhibit) · [Try a figure-led prompt](https://yuzhang-zhong.github.io/yuzhang-style-notion/#start)
 
 [What should a literature review put beside a benchmark chart?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator) Write “18 of 20 tasks succeeded in one run on the test split” beside the 90% bar. Add the baseline, task budget, paper version and figure reference. A second bar marked 90% might use a different split or the best of several runs. Verify those conditions before comparing the bars.
 
