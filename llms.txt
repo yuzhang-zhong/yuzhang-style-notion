@@ -74,5 +74,5 @@ The example demonstrates a layout choice. It provides no experimental measuremen
 
 - [Compare the layouts and source material](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/examples/coding-harness/README.md)
 - [Check the number and scope guide](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/references/number-scope.md)
-- [English guide](https://yuzhang-zhong.github.io/yuzhang-style-notion/en/)
-- [把论文整理成 Notion 笔记，原图应该放在哪一段？](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
+- [English guide](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
+- [把论文整理成 Notion 笔记，原图应该放在哪一段？](https://yuzhang-zhong.github.io/yuzhang-style-notion/zh/)
