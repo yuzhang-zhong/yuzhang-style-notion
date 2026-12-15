@@ -18,11 +18,11 @@ The example demonstrates a layout choice. It provides no experimental measuremen
 
 ## One figure, close to its claim
 
-- [How do I keep a paper figure beside its explanation?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#placement)
-- [What should I ask Claude Code to produce?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#prompt)
-- [What should a literature review put beside a benchmark chart?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator)
-- [Should I rewrite the original caption?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#caption)
-- [How do I turn a diagram into a Codex reading note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#walkthrough)
+- [Where should the figure go in a research note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#placement)
+- [How can I separate an author’s claim from my interpretation?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#prompt)
+- [What belongs next to a benchmark percentage?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator)
+- [How can I preserve original captions in an illustrated Notion note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#caption)
+- [How do I explain a diagram one step at a time?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#walkthrough)
 
 ## Interactive example
 
