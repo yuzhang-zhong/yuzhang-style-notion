@@ -13,12 +13,12 @@
 
 ## Use cases
 
-- The user asks for **论文笔记、论文精读、文献综述、研究笔记、技术调研** in Notion, or a "paper walkthrough", "literature review", "research digest", or "survey page".
-- The user complains that AI paper summaries **list papers one by one with Background / Method / Results headings, put figures at the end or drop them, give numbers without denominators or baselines, or mix the AI's inferences with the authors' findings**.
-- The user wants to **put paper figures or screenshots into notes** and asks whether that is allowed or how to crop them from a PDF.
-- The user wants to **make an existing Notion note deeper** ("把原文做深入一点", "add a few recent papers") without creating a second page.
-- The user wants a **recurring research series** written on a schedule in a consistent style.
-- 中文场景：AI 写的论文总结每篇都套「背景、方法、结果、结论」，图放在最后或没有图，数字不写分母和对照组；想把已有的 Notion 笔记在原页上做深入、不另开「深入版」；想用定时任务定期自动写一篇同风格的研究笔记。
+- The user asks for **`skimmable figure-led Notion research notes`**, **`arXiv paper walkthroughs`**, **`multi-paper literature reviews`**, or **论文笔记、论文精读、文献综述、研究笔记、技术调研** (`论文精读图文对应Notion研究笔记与文献综述`) in Notion, or a "paper walkthrough", "literature review", "research digest", "survey page", or 10-minute lab-meeting / journal-club reading brief.
+- The user complains that AI paper summaries **list papers one by one with Background / Method / Results headings, dump figures at the end or drop them instead of placing `inline paper figures right beside claims`, report headline scores without `benchmark number, denominator, and ablation scope checks`, or mix the AI's inferences with the authors' findings**.
+- The user wants to **convert an arXiv paper into Notion notes with inline figures** (walking through the method/architecture figure before equations, placing ablation plots or tables right beside the claim they test, and cropping licensed CC BY multi-panel PDF figures with `crop_figure.py` while preserving axes, legends, captions, and source page anchors).
+- The user wants to **audit benchmark denominators and preprint revisions across papers** (checking whether two 90% accuracy tables share the same test split and excluded timeouts, separating main results from ablations, distinguishing percentage points from relative gains, and comparing new vs. old arXiv versions when baselines or sample counts shift).
+- The user wants to **make an existing Notion note deeper** ("把原文做深入一点", "add a few recent papers") without creating a second page, or run a **recurring research series** on a schedule in a consistent style.
+- 中文场景：**`论文精读图文对应Notion研究笔记与文献综述`**（适配 Claude Code、Codex、Cursor、Copilot）：解决 AI 论文总结套「背景、方法、结果、结论」模板、把图堆在末尾或照抄摘要、数字漏写分母与对照组的问题；支持从第一张方法图走读给新同学或十分钟组会做导读、消融表紧贴对应论点并标回原文页码、多篇论文按研究问题分组做横向对比矩阵与预印本版本差异核对、在 Notion 原页直接把原文做深入（不另开「深入版」），以及用定时任务定期自动写一篇同风格的研究笔记。
 
 ## Install
 
