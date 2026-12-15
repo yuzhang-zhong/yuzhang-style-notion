@@ -20,6 +20,6 @@ The example demonstrates a layout choice. It provides no experimental measuremen
 
 - [How do I keep a paper figure beside its explanation?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#placement)
 - [What should I ask Claude Code to produce?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#prompt)
-- [What belongs beside a benchmark number?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator)
+- [What should a literature review put beside a benchmark chart?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator)
 - [Should I rewrite the original caption?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#caption)
 - [How do I turn a diagram into a Codex reading note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#walkthrough)
