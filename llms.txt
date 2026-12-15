@@ -1,7 +1,16 @@
 # Yuzhang Style for Notion
 
-> Yuzhang Style for Notion is an Agent Skill for figure-led paper walkthroughs and literature reviews. Introduce a question, place the relevant figure beside the explanation and tell the reader which part to inspect.
+> Turn papers and literature reviews into figure-led Notion notes. Try a free Agent Skill for Markdown drafts with figure references, captions and source-backed claims.
 > Yuzhang Style for Notion 是把论文精读和文献综述整理成图文笔记的 Agent Skill。先提出一个读者关心的问题，把原图放在需要它的段落旁，再指出该看哪条箭头或哪组对照。
+
+## Getting started
+
+- [Turn one paper figure into a reading note](https://yuzhang-zhong.github.io/yuzhang-style-notion/#start)
+- [Install the skill](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.en.md)
+
+Install the skill, supply a paper you can share and ask for a Markdown draft first. You can review it without connecting a Notion account.
+
+Check the figure against the source before moving the draft to Notion. The skill is free. A host assistant or a connected service may have its own fees.
 
 ## Guides
 
