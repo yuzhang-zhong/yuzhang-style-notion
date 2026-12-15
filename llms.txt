@@ -15,3 +15,11 @@
 - [Check the number and scope guide](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/references/number-scope.md)
 
 The example demonstrates a layout choice. It provides no experimental measurement of reading speed or comprehension.
+
+## One figure, close to its claim
+
+- [How do I keep a paper figure beside its explanation?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#placement)
+- [What should I ask Claude Code to produce?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#prompt)
+- [What belongs beside a benchmark number?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator)
+- [Should I rewrite the original caption?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#caption)
+- [How do I turn a diagram into a Codex reading note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#walkthrough)
