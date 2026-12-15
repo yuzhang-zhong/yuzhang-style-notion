@@ -10,7 +10,7 @@ An Agent Skill for Claude Code, Codex, and other assistants. Turn papers, figure
 
 [Where should a paper’s figure go in a Notion research note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
 
-[What belongs beside a benchmark number?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator) Keep the metric, denominator, evaluation split, baseline and paper version together. For example, 18 correct out of 20 is 90%. A second 90% on another test set answers a different question. Check both sources before comparing.
+[What should a literature review put beside a benchmark chart?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator) Write “18 of 20 tasks succeeded in one run on the test split” beside the 90% bar. Add the baseline, task budget, paper version and figure reference. A second bar marked 90% might use a different split or the best of several runs. Verify those conditions before comparing the bars.
 
 <a name="example"></a>
 
