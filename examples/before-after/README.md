@@ -3,7 +3,7 @@
 > 对应模式：**改稿（Revise）**。材料是同一篇论文：SWE-agent（[arXiv:2405.15793v3](https://arxiv.org/abs/2405.15793v3)）。左边是常见的 AI 论文摘要写法，为了对比自拟；右边是用这个技能改出来的同一段。
 
 <p align="center">
-  <img src="assets/before-after.png" width="860" alt="左右对比：左边按背景、方法、结果、结论罗列，图在文末且没有图注；右边从具体场景开始，橙色判断、原图紧跟图注、数字带分母和对照组" />
+  <a href="assets/before-after.png"><img src="assets/before-after.png" width="424" alt="左右对比：左边按背景、方法、结果、结论罗列，图在文末且没有图注；右边从具体场景开始，橙色判断、原图紧跟图注、数字带分母和对照组" /></a>
 </p>
 
 *两边都在本地按 Notion 的排版渲染，不是 Notion 截图。原文见 [before.md](before.md) 和 [after.md](after.md)。*

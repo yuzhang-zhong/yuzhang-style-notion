@@ -4,7 +4,7 @@ A desktop agent says it renamed a spreadsheet tab. What would convince you? You 
 
 In [OSWorld v2 §2.1–2.2](https://arxiv.org/html/2404.07972v2#S2), a task specifies the starting state, an instruction, and an evaluator. The starting state puts the agent in the right environment for the task. After the run, the evaluator checks the relevant final state. Those are two different jobs; you can see them on separate sides of Figure 2.
 
-![OSWorld workflow from task configuration through the coordinator to the simulator and evaluator](osworld-fig2.png)
+<a href="osworld-fig2.png"><img src="osworld-fig2.png" width="510" alt="OSWorld workflow from task configuration through the coordinator to the simulator and evaluator" /></a>
 
 *Xie et al., 2024, [OSWorld v2, Figure 2](https://arxiv.org/html/2404.07972v2#S2.F2), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped from the PDF page; figure content unchanged. Follow the task configuration on the left to the evaluator on the right.*
 

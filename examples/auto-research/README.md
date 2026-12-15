@@ -4,7 +4,7 @@
 
 在 [Yamada et al. 的论文 v1 §3.2.2](https://arxiv.org/html/2504.08066v1#S3.SS2.SSS2)，实验不是一张从头填到尾的清单，而是一棵可以继续长的树。每个节点对应一个实验尝试。正常跑通的节点有机会进一步改进；报错节点也可以继续探索，不过先处理它为什么跑不起来。
 
-[![AI Scientist-v2 图 2：四阶段的实验搜索树；右侧图例区分 refinement 和 debugging](ai-scientist-v2-fig2.png)](ai-scientist-v2-fig2.png)
+[<img src="ai-scientist-v2-fig2.png" width="407" alt="AI Scientist-v2 图 2：四阶段的实验搜索树；右侧图例区分 refinement 和 debugging" />](ai-scientist-v2-fig2.png)
 
 *Yamada et al., 2025，[AI Scientist-v2 v1，图 2](https://arxiv.org/html/2504.08066v1#S3.F2)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。直接裁自论文页，未改图内内容。先看右下角的两条分支，再沿虚线看较好的实验节点如何进入下一阶段。*
 

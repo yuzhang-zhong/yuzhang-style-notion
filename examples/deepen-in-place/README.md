@@ -33,13 +33,13 @@
 
 12.47% 的分母是 SWE-bench 的 2,294 道题。每道题都来自一个真实的 GitHub issue 和修好它的那个 PR：模型拿到 issue 文字和当时的代码库，生成一个补丁，再用这个仓库自己的测试判分 [Jimenez et al., 2024, §2]。
 
-![SWE-bench 论文图 1：左边是 issue 和代码库，中间是模型生成的 PR，右边是补丁前后的单元测试结果。](assets/swe-bench-fig1-task.png)
+<a href="assets/swe-bench-fig1-task.png"><img src="assets/swe-bench-fig1-task.png" width="510" alt="SWE-bench 论文图 1：左边是 issue 和代码库，中间是模型生成的 PR，右边是补丁前后的单元测试结果。" /></a>
 
 *[Jimenez et al., 2024, Fig. 1](https://arxiv.org/abs/2310.06770)：看右边的表，Pre PR 一列是叉、Post PR 一列是勾的那几行，就是判分用的测试。裁剪自原文第 1 页，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。*
 
 题目经过三道筛：从 12 个热门 Python 仓库抓了约 90,000 个 PR；只留下解决了某个 issue、并且改了测试文件的；再实际跑一遍，只留下至少有一个测试从失败变成通过、并且能装上能跑的 [Jimenez et al., 2024, §2.1]。
 
-![SWE-bench 论文图 2：抓取 PR、按属性筛选、按执行结果筛选三个阶段。](assets/swe-bench-fig2-filter.png)
+<a href="assets/swe-bench-fig2-filter.png"><img src="assets/swe-bench-fig2-filter.png" width="510" alt="SWE-bench 论文图 2：抓取 PR、按属性筛选、按执行结果筛选三个阶段。" /></a>
 
 *[Jimenez et al., 2024, Fig. 2](https://arxiv.org/abs/2310.06770)：从左到右读，第 3 步「PR passes all tests」就是后面判分的依据。裁剪自原文第 2 页，CC BY 4.0。*
 

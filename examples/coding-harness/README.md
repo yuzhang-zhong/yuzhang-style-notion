@@ -4,7 +4,7 @@
 
 这张外环图把「决定改什么」和「怎么知道改了有用」连在了一起。可以从中间看起，不用把七个框从头背一遍。
 
-[![Coding Harness 外环原图：从捕获失败、归因、最小修改和回归验证，到发布、观察与回滚](coding-harness-loop.png)](coding-harness-loop.png)
+[<img src="coding-harness-loop.png" width="471" alt="Coding Harness 外环原图：从捕获失败、归因、最小修改和回归验证，到发布、观察与回滚" />](coding-harness-loop.png)
 
 *作者自绘，出自 [Coding 原文的 Harness 外环章节](https://yuzhang-zhong.github.io/blog/agent-harness-coding/zh/#harness-%E5%A4%96%E7%8E%AF%E6%A0%B9%E6%8D%AE%E4%BB%BB%E5%8A%A1%E7%BB%93%E6%9E%9C%E6%8C%81%E7%BB%AD%E6%94%B9%E8%BF%9B-harness)，概念参考 [Lin et al., AHE v1](https://arxiv.org/abs/2604.25850v1)。先读第 2、3、4 步：归因、改一处、跑回归。底部的「观测结果」和「推广或回滚」说明改动不是写完就生效。*
 

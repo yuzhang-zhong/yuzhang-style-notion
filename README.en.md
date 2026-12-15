@@ -22,7 +22,7 @@ The [Auto-Research Harness example in Chinese](examples/auto-research/README.md)
 
 In my [Computer-Use Agent Harness](https://yuzhang-zhong.github.io/blog/agent-harness-computer-use/) notes, I started with a practical question about OSWorld: **If an agent says it's done, how does the benchmark know it actually changed the file?** That gives you a reason to look at Figure 2 and an idea of which part to follow.
 
-![OSWorld Figure 2: task configuration on the left, coordinator in the center, and virtual machine and evaluation on the right](examples/osworld-note/osworld-fig2.png)
+<a href="examples/osworld-note/osworld-fig2.png"><img src="examples/osworld-note/osworld-fig2.png" width="610" alt="OSWorld Figure 2: task configuration on the left, coordinator in the center, and virtual machine and evaluation on the right" /></a>
 
 *Xie et al., 2024, [OSWorld v2, Figure 2](https://arxiv.org/html/2404.07972v2#S2.F2), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped from the paper page; figure content unchanged. Look for the evaluator on the right: it checks the state after the task, rather than asking the agent whether it succeeded.*
 
@@ -73,7 +73,7 @@ Expect one Markdown section you can read on its own: a question, an attributed f
 - [Runbook and acceptance checks](references/runbook.md) · [Evidence review](references/evidence-pass.md) · [Short fictional example](examples/figure-led-section.md) · [Crop a paper figure by its caption](scripts/crop_figure.py)
 
 
-<img src="assets/research-note-cover.webp" width="720" alt="Editorial illustration of loose reading material becoming a note with a figure and its caption" />
+<a href="assets/research-note-cover.webp"><img src="assets/research-note-cover.webp" width="610" alt="Editorial illustration of loose reading material becoming a note with a figure and its caption" /></a>
 
 </details>
 

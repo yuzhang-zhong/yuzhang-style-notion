@@ -4,7 +4,7 @@
 
 在 [OSWorld v2 §2.1–2.2](https://arxiv.org/html/2404.07972v2#S2)，任务不光是一条用自然语言写的指令，还给定初始状态和验收方式。图左边是怎么把任务准备好，右边是动作跑完之后看什么。
 
-[![OSWorld 图 2：左侧是任务配置，中间是协调器，右侧是虚拟机和评估器](osworld-fig2.png)](osworld-fig2.png)
+[<img src="osworld-fig2.png" width="510" alt="OSWorld 图 2：左侧是任务配置，中间是协调器，右侧是虚拟机和评估器" />](osworld-fig2.png)
 
 *Xie et al., 2024，[OSWorld v2，图 2](https://arxiv.org/html/2404.07972v2#S2.F2)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。从 PDF 页裁出，图内内容未改。看右侧的 evaluator：它检查任务结束后的状态。*
 

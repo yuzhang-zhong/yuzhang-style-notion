@@ -3,7 +3,7 @@
 > 对应模式：**新写（New）**。论文：Yang et al., *SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering*, NeurIPS 2024（[arXiv:2405.15793v3](https://arxiv.org/abs/2405.15793v3)，CC BY 4.0）。
 
 <p align="center">
-  <img src="assets/preview.png" width="720" alt="按 Notion 样式渲染的 SWE-agent 精读页：场景开头、橙色判断、论文图 1 和斜体图注" />
+  <a href="assets/preview.png"><img src="assets/preview.png" width="228" alt="按 Notion 样式渲染的 SWE-agent 精读页：场景开头、橙色判断、论文图 1 和斜体图注" /></a>
 </p>
 
 *页面在本地按 Notion 的排版渲染，不是 Notion 截图。完整内容见 [page.md](page.md)。*
