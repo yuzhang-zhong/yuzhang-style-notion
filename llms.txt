@@ -23,3 +23,8 @@ The example demonstrates a layout choice. It provides no experimental measuremen
 - [What should a literature review put beside a benchmark chart?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator)
 - [Should I rewrite the original caption?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#caption)
 - [How do I turn a diagram into a Codex reading note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#walkthrough)
+
+## Interactive example
+
+- [What changes when the figure moves?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#exhibit) Switch between the plain and illustrated versions of the same note. Try to find the sentence that explains the loop without leaving the figure.
+- [Source for the example](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/22f3f80c7443e71cf5bf624f4df272429a45da51/examples/coding-harness/layout-figure-led.webp)
