@@ -15,7 +15,7 @@ authors:
 repository-code: "https://github.com/yuzhang-zhong/yuzhang-style-notion"
 url: "https://github.com/yuzhang-zhong/yuzhang-style-notion"
 license: MIT
-version: 1.1.1
+version: 1.2.0
 date-released: 2026-12-09
 keywords:
   - agent skills
@@ -28,3 +28,6 @@ keywords:
   - literature review
   - technical writing
   - figure placement
+  - 论文笔记
+  - 论文精读
+  - 文献综述
