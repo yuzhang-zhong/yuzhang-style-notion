@@ -1,0 +1,17 @@
+# Yuzhang Style for Notion
+
+> Yuzhang Style for Notion is an Agent Skill for figure-led paper walkthroughs and literature reviews. Introduce a question, place the relevant figure beside the explanation and tell the reader which part to inspect.
+> Yuzhang Style for Notion 是把论文精读和文献综述整理成图文笔记的 Agent Skill。先提出一个读者关心的问题，把原图放在需要它的段落旁，再指出该看哪条箭头或哪组对照。
+
+## Guides
+
+- [Where should a paper’s figure go in a Notion research note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/en/)
+- [把论文整理成 Notion 笔记，原图应该放在哪一段？](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
+- [GitHub README](https://github.com/yuzhang-zhong/yuzhang-style-notion#readme)
+
+## Sources
+
+- [Compare the layouts and source material](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/examples/coding-harness/README.md)
+- [Check the number and scope guide](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/references/number-scope.md)
+
+The example demonstrates a layout choice. It provides no experimental measurement of reading speed or comprehension.
