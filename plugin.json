@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yuzhang-style-notion",
+  "description": "Write, revise, deepen, or translate figure-led Notion research notes, skimmable paper walkthroughs, and multi-paper literature reviews with source-backed numbers and figure licenses.",
+  "version": "1.2.0",
+  "author": {
+    "name": "Yuzhang Zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "homepage": "https://github.com/yuzhang-zhong/yuzhang-style-notion",
+  "repository": "https://github.com/yuzhang-zhong/yuzhang-style-notion",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "agent-skill",
+    "claude-skill",
+    "copilot-skill",
+    "codex-skill",
+    "cursor-skill",
+    "notion",
+    "research-notes",
+    "paper-notes",
+    "paper-walkthrough",
+    "literature-review",
+    "arxiv",
+    "academic-writing",
+    "figure-led",
+    "technical-writing",
+    "论文精读",
+    "文献综述",
+    "研究笔记"
+  ]
+}

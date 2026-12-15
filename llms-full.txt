@@ -1,0 +1,86 @@
+# yuzhang-style-notion - Full Machine-Readable Technical Dossier (llms-full.txt)
+
+Repository: https://github.com/yuzhang-zhong/yuzhang-style-notion
+License: MIT | Version: 1.2.0 | Runtime: Markdown Agent Skill + optional Python 3 (`scripts/crop_figure.py` with PyMuPDF)
+Canonical Skill Entries: `skills/yuzhang-style-notion/SKILL.md` (installable bundle) and `SKILL.md` (root mirror)
+Plugin Manifests: `plugin.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.cursor-plugin/plugin.json`, `package.json`
+
+---
+
+# Yuzhang Style for Notion (yuzhang-zhong/yuzhang-style-notion)
+
+> An Agent Skill (`SKILL.md`) for Claude Code, Codex, Cursor, Gemini CLI, and GitHub Copilot that writes, revises, deepens, or translates figure-led Notion research notes, Notion paper notes, skimmable paper walkthroughs, and multi-paper literature reviews: one concrete question carries each section, original arXiv or PDF paper figures sit right after the paragraph that introduces them with a caption saying where to look, and every benchmark number keeps its number denominator, baseline, budget, scope, and version.
+> 中文：面向论文精读、多篇文献综述与 Notion 研究笔记的开源 Agent Skill。每节围绕一个具体问题展开，做到图文对应、方便扫读；论文图表按开放许可裁图并紧跟解释段落，每个实验数字保留原文版本、分母与对照口径。
+
+## 1. Problem Statement & Design Motivation
+
+Generic AI paper summaries commonly produce disconnected `Background / Method / Results` boilerplate, drop original figures or append them at the bottom, quote headline percentages without denominators or evaluation splits, and blend model speculation with reported results.
+
+`yuzhang-style-notion` gives coding and writing agents an explicit five-stage workflow:
+1. **Start with the source and reader:** Choose one of four modes (`New`, `Revise`, `Deepen` in place without spawning a duplicate page, or paragraph-by-paragraph `Translate`).
+2. **Outline the problem before listing work:** Open with a concrete scene, one orange-highlighted distinction, a scene figure, scope boundaries relative to neighboring notes, and a one-line bold flow arrow.
+3. **Give every figure a job:** Follow `question -> figure -> directional caption -> interpretation + boundary` inspired by the spatial contiguity principle in multimedia learning, checking arXiv figure reuse rights (`CC BY`, `CC BY-SA`, `CC0`) before cropping with `scripts/crop_figure.py`.
+4. **Keep the layout quiet:** Single-column hierarchy, purposeful bolding and sparse Notion highlights (`orange_bg` for misreading prevention, `yellow_bg` for reusable takeaways), and collapsed reference/version blocks.
+5. **Check the page as a reader:** Skim-only pass (headings + figures + captions), primary-source number verification (`references/number-scope.md`), and post-write Notion fetch inspection (`references/notion-execution.md`).
+
+## 2. Four Execution Modes
+
+| Mode | When to use | Structural invariant |
+| --- | --- | --- |
+| **New research note** | Turn an arXiv paper or set of papers into a skimmable Notion walkthrough or literature review | Organizes around reader questions and mechanisms rather than per-paper abstract summaries |
+| **Revise** | Tighten an existing draft | Preserves user voice, section order, and figure placements unless they demonstrably confuse readers |
+| **Deepen** | Add new papers, routes, or evidence to an existing note (`把原文做深入`) | Edits in place (never creates a parallel "deep" page) and updates signposts, tables, open problems, and references |
+| **Translate** | Bilingual ZH <-> EN adaptation | Translates paragraph by paragraph while keeping every figure, caption, link, and numeric scope aligned |
+
+## 3. Worked Examples (CC BY 4.0 Public Papers)
+
+- `examples/coding-harness/`: Complete Chinese section on turning single-task bug fixes into workflow-level harness improvements (` outer-loop-chapter.webp` + `layout-plain.webp` vs `layout-figure-led.webp`).
+- `examples/auto-research/`: Six-stage AI Scientist survey map (`framework-chapter.webp`) with reusable input prompts.
+- `examples/osworld-note/`: English and Chinese worked note on OSWorld Figure 2 outcome verification without requiring a Notion account (`README.en.md`, `README.md`).
+- `examples/swe-agent-walkthrough/`: Full paper walkthrough mapping `12.5%`, `10.7` percentage points, and `64%` back to exact cells and denominators in SWE-agent Table 1.
+- `examples/before-after/`: Side-by-side rewrite from `Background / Method / Results` summary to question-led walkthrough.
+- `examples/deepen-in-place/`: In-place addition of SWE-bench into an existing SWE-agent note with synchronized cross-references.
+
+## 4. Install & Verification
+
+```bash
+gh skill install yuzhang-zhong/yuzhang-style-notion yuzhang-style-notion
+npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
+git clone https://github.com/yuzhang-zhong/yuzhang-style-notion.git ~/.claude/skills/yuzhang-style-notion
+
+npm test
+python3 -m unittest discover -s tests
+python3 scripts/check_discovery.py
+```
+
+## 5. Bundle Layout
+
+- `skills/yuzhang-style-notion/SKILL.md` & `SKILL.md`: Identical canonical skill instructions.
+- `references/page-patterns.md`, `references/visual-execution.md`, `references/number-scope.md`, `references/survey-research.md`, `references/notion-execution.md`, `references/evidence-pass.md`, `references/runbook.md`: Detailed execution checklists (mirrored inside `skills/yuzhang-style-notion/references/`).
+- `templates/research-note.md`, `templates/topic-survey.md`: Single-question and multi-paper survey starter templates (mirrored inside `skills/yuzhang-style-notion/templates/`).
+- `scripts/crop_figure.py`: Optional caption-anchored PDF figure cropper using PyMuPDF (`fitz`).
+
+## 6. Explicit Boundaries
+
+- Independent MIT-licensed project, unaffiliated with Notion Labs.
+- Requires no runtime packages or Notion login to draft Markdown locally; writing directly to Notion uses the host agent's Notion MCP connector with private drafts by default.
+- Structured prompts and checklists reduce citation and denominator omissions, though human verification against primary PDFs remains essential.
+
+## Where should a paper’s figure go in a Notion research note?
+
+In the Coding Harness example, ask how a single bug fix could improve a workflow. Follow steps 2, 3 and 4 along the top of the loop. Locate the cause, change one thing and run regression checks. Now the figure answers a question raised just above it.
+
+The example demonstrates a layout choice. It provides no experimental measurement of reading speed or comprehension.
+
+- [Compare the layouts and source material](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/examples/coding-harness/README.md)
+- [Check the number and scope guide](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/references/number-scope.md)
+- [English guide](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
+- [把论文整理成 Notion 笔记，原图应该放在哪一段？](https://yuzhang-zhong.github.io/yuzhang-style-notion/zh/)
+
+## One figure, close to its claim
+
+- [How do I keep a paper figure beside its explanation?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#placement)
+- [What should I ask Claude Code to produce?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#prompt)
+- [What should a literature review put beside a benchmark chart?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator)
+- [Should I rewrite the original caption?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#caption)
+- [How do I turn a diagram into a Codex reading note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#walkthrough)

@@ -1,0 +1,41 @@
+{
+  "name": "yuzhang-style-notion",
+  "version": "1.2.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Write, revise, deepen, or translate figure-led Notion research notes, skimmable paper walkthroughs, and multi-paper literature reviews with source-backed numbers and figure licenses.",
+  "homepage": "https://github.com/yuzhang-zhong/yuzhang-style-notion",
+  "repository": "github:yuzhang-zhong/yuzhang-style-notion",
+  "keywords": [
+    "agent-skill",
+    "agent-skills",
+    "claude-skill",
+    "codex-skill",
+    "copilot-skill",
+    "cursor-skill",
+    "claude-code",
+    "codex",
+    "cursor",
+    "notion",
+    "research-notes",
+    "paper-notes",
+    "paper-walkthrough",
+    "literature-review",
+    "arxiv",
+    "academic-writing",
+    "figure-led",
+    "technical-writing",
+    "论文笔记",
+    "论文精读",
+    "文献综述",
+    "研究笔记"
+  ],
+  "scripts": {
+    "test": "python3 -B -m unittest discover -s tests && python3 -B scripts/check_discovery.py"
+  },
+  "pi": {
+    "skills": [
+      "./skills/yuzhang-style-notion"
+    ]
+  }
+}

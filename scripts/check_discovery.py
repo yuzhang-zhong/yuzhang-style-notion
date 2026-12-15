@@ -26,6 +26,11 @@ def main():
     if not name or name.group(1) != spec["expectedSkill"]:
         failures.append(f"SKILL.md name is {name.group(1) if name else 'missing'}, expected {spec['expectedSkill']}")
 
+    bundled_skill = ROOT / "skills" / spec["expectedSkill"] / "SKILL.md"
+    if not bundled_skill.exists() or bundled_skill.read_text(encoding="utf-8") != text.get("SKILL.md", ""):
+        failures.append(f"skills/{spec['expectedSkill']}/SKILL.md missing or out of sync with root SKILL.md")
+        print(f"FAIL skills/{spec['expectedSkill']}/SKILL.md out of sync with root SKILL.md")
+
     for q in spec["queries"]:
         missing = [t for t in q["requiredTerms"] if t.lower() not in corpus]
         print(f"{'ok  ' if not missing else 'FAIL'} {q['id']}: {q['query']}" + (f"  (missing: {', '.join(missing)})" if missing else ""))

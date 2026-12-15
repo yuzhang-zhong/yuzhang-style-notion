@@ -1,6 +1,6 @@
 # Yuzhang Style for Notion
 
-**把一篇论文或一组材料，整理成一页好读、能查证的 Notion 研究笔记。** 每节讲一个问题，图和解释放在一起，关键结论能找到出处。
+**把单篇论文精读或多篇文献综述，整理成图文对应、方便扫读的 Notion 研究笔记。** 每节围绕一个问题展开，论文图表和解释紧挨在一起，只扫标题与图注也能跟住主线，关键结论都能查回出处。
 
 [看完整章节截图](#example) · [安装与试用](#quickstart) · [SKILL.md](SKILL.md) · [English](README.en.md)
 
@@ -81,9 +81,10 @@
 
 ## 安装与试用
 
-用 [Skills CLI](https://github.com/vercel-labs/skills) 选 Claude Code、Codex 等客户端：
+用 GitHub CLI 或 [Skills CLI](https://github.com/vercel-labs/skills) 安装到 Claude Code、Codex、Cursor、GitHub Copilot 等客户端：
 
 ```bash
+gh skill install yuzhang-zhong/yuzhang-style-notion yuzhang-style-notion
 npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
 ```
 
@@ -131,6 +132,17 @@ npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
 <a href="assets/research-note-cover.webp"><img src="assets/research-note-cover.webp" width="610" alt="编辑插画：把散落的阅读材料整理成一张有图和图注的研究笔记" /></a>
 
 *这张是 AI 生成的插画。上面的原文截图来自公开笔记。*
+
+</details>
+
+<details>
+<summary>English overview & common scenarios</summary>
+
+`yuzhang-style-notion` is an open-source Agent Skill and paper skill for Claude Code, Codex, Cursor, and GitHub Copilot that writes, revises, deepens, and translates figure-led Notion research notes, Notion paper notes, and multi-paper literature review pages.
+
+- **Common workflows:** Use it when you want to "turn arXiv paper into skimmable Notion walkthrough" sections, format a skimmable paper walkthrough where each original figure sits right beside the claim it explains, or structure a literature review around concrete research questions instead of disconnected paper abstracts.
+- **Evidence & number scope:** Keeps every benchmark number paired with its number denominator, baseline, evaluation split, scope, source version, and figure license (`CC BY`, `CC BY-SA`, `CC0`, or self-drawn schematic).
+- **Full English guide:** Read [README.en.md](README.en.md).
 
 </details>
 

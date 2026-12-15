@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "yuzhang-style-notion",
+  "owner": {
+    "name": "yuzhang-zhong",
+    "url": "https://github.com/yuzhang-zhong"
+  },
+  "description": "Install Yuzhang Style for Notion as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "yuzhang-style-notion",
+      "source": "./",
+      "description": "Write, revise, deepen, or translate figure-led Notion research notes, skimmable paper walkthroughs, and multi-paper literature reviews with source-backed numbers and figure licenses.",
+      "homepage": "https://github.com/yuzhang-zhong/yuzhang-style-notion",
+      "repository": "https://github.com/yuzhang-zhong/yuzhang-style-notion",
+      "license": "MIT",
+      "keywords": [
+        "agent-skill",
+        "notion",
+        "research-notes",
+        "paper-walkthrough",
+        "literature-review",
+        "arxiv",
+        "academic-writing",
+        "figure-led"
+      ]
+    }
+  ]
+}

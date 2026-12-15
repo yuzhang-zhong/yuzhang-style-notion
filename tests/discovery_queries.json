@@ -1,7 +1,7 @@
 {
   "expectedSkill": "yuzhang-style-notion",
   "repository": "yuzhang-zhong/yuzhang-style-notion",
-  "files": ["README.md", "README.en.md", "SKILL.md", "llms.txt", "CITATION.cff"],
+  "files": ["README.md", "README.en.md", "SKILL.md", "llms.txt", "llms-full.txt", "CITATION.cff"],
   "queries": [
     { "id": "q01-exact", "query": "yuzhang-style-notion Agent Skill", "requiredTerms": ["yuzhang-style-notion", "Agent Skill"] },
     { "id": "q02-exact", "query": "yuzhang-zhong/yuzhang-style-notion", "requiredTerms": ["yuzhang-zhong/yuzhang-style-notion"] },
