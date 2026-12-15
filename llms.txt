@@ -63,3 +63,16 @@ npx skills add yuzhang-zhong/yuzhang-style-notion --skill yuzhang-style-notion
 ## Related projects
 
 - [roblox-style-video](https://github.com/yuzhang-zhong/roblox-style-video) · [lego-style-video](https://github.com/yuzhang-zhong/lego-style-video) · [minecraft-style-video](https://github.com/yuzhang-zhong/minecraft-style-video) · [skill-onboarding](https://github.com/yuzhang-zhong/skill-onboarding) · [API-Guard](https://github.com/yuzhang-zhong/API-Guard)
+- [README (Chinese)](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.md)
+- [README (English)](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.en.md)
+
+## Where should a paper’s figure go in a Notion research note?
+
+In the Coding Harness example, ask how a single bug fix could improve a workflow. Follow steps 2, 3 and 4 along the top of the loop. Locate the cause, change one thing and run regression checks. Now the figure answers a question raised just above it.
+
+The example demonstrates a layout choice. It provides no experimental measurement of reading speed or comprehension.
+
+- [Compare the layouts and source material](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/examples/coding-harness/README.md)
+- [Check the number and scope guide](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/references/number-scope.md)
+- [English guide](https://yuzhang-zhong.github.io/yuzhang-style-notion/en/)
+- [把论文整理成 Notion 笔记，原图应该放在哪一段？](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
