@@ -4,6 +4,8 @@
 
 [看完整章节截图](#example) · [安装与试用](#quickstart) · [SKILL.md](SKILL.md) · [English](README.en.md)
 
+[把论文整理成 Notion 笔记，原图应该放在哪一段？](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
+
 <a name="example"></a>
 
 ## 先看这两节

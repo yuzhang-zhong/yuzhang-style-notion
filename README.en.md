@@ -8,6 +8,8 @@ An Agent Skill for Claude Code, Codex, and other assistants. Turn papers, figure
 
 </div>
 
+[Where should a paper’s figure go in a Notion research note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/en/)
+
 <a name="example"></a>
 
 ## What a note looks like
