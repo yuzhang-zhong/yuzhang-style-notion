@@ -10,6 +10,8 @@ An Agent Skill for Claude Code, Codex, and other assistants. Turn papers, figure
 
 [Where should a paper’s figure go in a Notion research note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
 
+[What belongs beside a benchmark number?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator) Keep the metric, denominator, evaluation split, baseline and paper version together. For example, 18 correct out of 20 is 90%. A second 90% on another test set answers a different question. Check both sources before comparing.
+
 <a name="example"></a>
 
 ## What a note looks like

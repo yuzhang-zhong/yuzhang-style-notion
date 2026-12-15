@@ -6,6 +6,8 @@
 
 [把论文整理成 Notion 笔记，原图应该放在哪一段？](https://yuzhang-zhong.github.io/yuzhang-style-notion/zh/)
 
+[综述里的实验数字怎样保留口径？](https://yuzhang-zhong.github.io/yuzhang-style-notion/zh/#denominator) 将指标、分母、测试划分、基线和论文版本放在一起。例如 20 题答对 18 题是 90%，另一测试集的 90% 对应不同问题。先核对两份原始材料。
+
 <a name="example"></a>
 
 ## 先看这两节

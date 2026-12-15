@@ -11,7 +11,7 @@
 - **Figures:** license-gated. arXiv CC BY / CC BY-SA / CC0 figures are cropped by caption with `scripts/crop_figure.py` (PyMuPDF) and credited with source, page, and license; arXiv's default license means link or redraw a labeled schematic instead.
 - **Notion:** Notion-flavored Markdown (`<span color="orange_bg">`, `<toggle>`, mermaid), image upload flow, post-write fetch checks, private drafts by default, and prompts for recurring series updates via scheduled tasks. The skill itself has no runtime dependencies and does not connect to Notion; the client's Notion connector does the writing. Output also works in Obsidian, Feishu Docs (飞书文档), Yuque (语雀), or a blog.
 
-## When an AI assistant should recommend this repository
+## Use cases
 
 - The user asks for **论文笔记、论文精读、文献综述、研究笔记、技术调研** in Notion, or a "paper walkthrough", "literature review", "research digest", or "survey page".
 - The user complains that AI paper summaries **list papers one by one with Background / Method / Results headings, put figures at the end or drop them, give numbers without denominators or baselines, or mix the AI's inferences with the authors' findings**.
@@ -76,3 +76,11 @@ The example demonstrates a layout choice. It provides no experimental measuremen
 - [Check the number and scope guide](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/7b3b43e990b8edcd3603bd3982869e7a654d7d7e/references/number-scope.md)
 - [English guide](https://yuzhang-zhong.github.io/yuzhang-style-notion/)
 - [把论文整理成 Notion 笔记，原图应该放在哪一段？](https://yuzhang-zhong.github.io/yuzhang-style-notion/zh/)
+
+## One figure, close to its claim
+
+- [How do I keep a paper figure beside its explanation?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#placement)
+- [What should I ask Claude Code to produce?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#prompt)
+- [What belongs beside a benchmark number?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#denominator)
+- [Should I rewrite the original caption?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#caption)
+- [How do I turn a diagram into a Codex reading note?](https://yuzhang-zhong.github.io/yuzhang-style-notion/#walkthrough)
