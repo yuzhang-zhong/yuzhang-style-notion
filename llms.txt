@@ -66,8 +66,8 @@ git clone https://github.com/yuzhang-zhong/yuzhang-style-notion.git ~/.claude/sk
 ## Related projects
 
 - [roblox-style-video](https://github.com/yuzhang-zhong/roblox-style-video) · [lego-style-video](https://github.com/yuzhang-zhong/lego-style-video) · [minecraft-style-video](https://github.com/yuzhang-zhong/minecraft-style-video) · [skill-onboarding](https://github.com/yuzhang-zhong/skill-onboarding) · [API-Guard](https://github.com/yuzhang-zhong/API-Guard)
-- [README (Chinese)](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.md)
-- [README (English)](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.en.md)
+- [README (Chinese)](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.zh-CN.md)
+- [README (English)](https://github.com/yuzhang-zhong/yuzhang-style-notion/blob/main/README.md)
 
 ## Where should a paper’s figure go in a Notion research note?
 
