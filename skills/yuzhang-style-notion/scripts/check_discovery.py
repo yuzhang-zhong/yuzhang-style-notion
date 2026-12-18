@@ -4,7 +4,8 @@
 Each query in tests/discovery_queries.json lists terms a reader or an AI assistant would search for.
 A query passes when all of its terms appear (case-insensitive) somewhere in the listed files.
 The check also confirms that SKILL.md's frontmatter name matches the expected skill name and that
-every relative link in the READMEs points to a file that exists.
+every relative link in the READMEs points to a file that exists, and that README.md
+(the English page) has no Chinese, Japanese or Korean prose; that text belongs in README.zh-CN.md.
 
     python scripts/check_discovery.py
 """
@@ -37,7 +38,18 @@ def main():
         if missing:
             failures.append(q["id"])
 
-    for readme in ("README.md", "README.en.md"):
+    cjk = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\uf900-\ufaff\uff01-\uff60]")
+    fenced = False
+    for i, line in enumerate(text.get("README.md", "").splitlines(), 1):
+        if re.match(r"\s*(```|~~~)", line):
+            fenced = not fenced
+            continue
+        prose = re.sub(r"`[^`]*`|!?\[[^\]]*\]\([^)]*\)|<a\b[^>]*>[^<]*</a>|<[^>]+>", "", line)
+        if not fenced and cjk.search(prose):
+            failures.append(f"README.md:{i}: non-English prose belongs in README.zh-CN.md")
+            print(f"FAIL README.md:{i}: non-English prose belongs in README.zh-CN.md: {prose.strip()[:60]}")
+
+    for readme in ("README.md", "README.zh-CN.md"):
         for target in re.findall(r"\]\(([^)#\s]+)(?:#[^)]*)?\)|src=\"([^\"]+)\"", text.get(readme, "")):
             path = next(t for t in target if t)
             if not re.match(r"[a-z]+://", path) and not (ROOT / path).exists():
